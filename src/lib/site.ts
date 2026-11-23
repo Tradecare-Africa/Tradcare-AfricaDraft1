@@ -25,6 +25,48 @@ export const SITE = {
   ],
 };
 
+/**
+ * Product websites in the Tradecare ecosystem (ecosystem bar, footer, search).
+ * Single source for the external URLs.
+ */
+export const PRODUCT_SITES = [
+  {
+    slug: 'academy',
+    name: 'Tradecare Academy',
+    oneLiner: 'Train your team or yourself',
+    url: 'https://academy.tradecareafrica.com', // TODO(confirm domain)
+  },
+  {
+    slug: 'zaosafi',
+    name: 'Zao Safi',
+    oneLiner: 'Sell or buy quality produce',
+    url: 'https://zaosafi.com', // TODO(confirm domain)
+  },
+  {
+    slug: 'farmdatapod',
+    name: 'Farm Data Pod',
+    oneLiner: 'Digitise your farms and supply chain',
+    url: 'https://farmdatapod.com', // TODO(confirm domain)
+  },
+  {
+    slug: 'tcert',
+    name: 'T-Cert',
+    oneLiner: 'Manage certification and audits',
+    url: 'https://tcert.tradecareafrica.com', // TODO(confirm domain)
+  },
+  {
+    slug: 'market',
+    name: 'Tradecare Market',
+    oneLiner: 'Buy and sell certified produce',
+    url: 'https://market.tradecareafrica.com', // TODO(confirm domain)
+  },
+] as const;
+
+export type ProductSite = (typeof PRODUCT_SITES)[number];
+
+/** Canonical site URL for metadata, sitemap and robots. Set NEXT_PUBLIC_SITE_URL in production. */
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://tradecareafrica.com').replace(/\/$/, '');
+
 /** Office location (1°13'42.2"S 36°44'35.4"E). Used by the footer, contact page map and JSON-LD. */
 export const LOCATION = {
   lat: -1.2283976,
