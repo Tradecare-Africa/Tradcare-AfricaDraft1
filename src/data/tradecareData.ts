@@ -1075,7 +1075,93 @@ export const FOUNDER_DATA = {
   ],
 };
 
-export const CASE_STUDIES = [
+export interface CaseStudy {
+  id: string;
+  title: string;
+  partner: string;
+  period: string;
+  location?: string;
+  status: string;
+  /** Source of the figures. */
+  auditor: string;
+  summary: string;
+  featured?: boolean;
+  /** What the programme covered (shown as chips). */
+  scope?: string[];
+  metrics: { value: string; label: string }[];
+  /** Story text. "[to supply]" marks copy still to be written. */
+  story?: { challenge: string; whatWeDid: string; results: string };
+  lessonsLearned?: string[];
+  buyers?: string[];
+}
+
+const TO_SUPPLY = '[to supply]';
+
+export const CASE_STUDIES: CaseStudy[] = [
+  {
+    id: 'kinale',
+    title: 'Kinale Farmers Association',
+    partner: 'Kinale Farmers Association',
+    period: '[Period to supply]',
+    location: 'Kinale, Kiambu County',
+    status: 'Featured case · Control Tower integration',
+    auditor: 'Tradecare programme records [source to supply]',
+    summary: 'Certification, extension, a digital platform and the marketplace, used together: the Control Tower model in one farmers association.',
+    featured: true,
+    scope: ['Certification', 'Extension', 'Digital platform', 'Marketplace'],
+    metrics: [
+      { value: '85%', label: 'Certification pass rate' },
+      { value: 'Significant', label: 'Input cost reduction [figure to supply]' },
+    ],
+    story: { challenge: TO_SUPPLY, whatWeDid: TO_SUPPLY, results: TO_SUPPLY },
+  },
+  {
+    id: 'idh-extension-pilot',
+    title: 'IDH Extension Pilot',
+    partner: 'IDH',
+    period: '2020–2023',
+    location: 'Embu County',
+    status: 'Extension programme',
+    auditor: 'Programme records with IDH [source to supply]',
+    summary: 'An extension pilot with 3,000 coffee farmers in Embu County.',
+    scope: ['Extension', 'Coffee'],
+    metrics: [
+      { value: '3,000', label: 'Coffee farmers reached' },
+      { value: '85%', label: 'Farmer retention' },
+      { value: 'Significant', label: 'Yield improvement [figure to supply]' },
+    ],
+    story: { challenge: TO_SUPPLY, whatWeDid: TO_SUPPLY, results: TO_SUPPLY },
+  },
+  {
+    id: 'fresh-produce-exporters-association',
+    title: 'Fresh Produce Exporters Association',
+    partner: 'Fresh Produce Exporters Association',
+    period: '2021–2022',
+    status: 'Certification preparation and training',
+    auditor: 'Programme records [source to supply]',
+    summary: 'GLOBALG.A.P. and FSMS certification preparation and training for 15 member companies, all of which were certified.',
+    scope: ['Certification preparation', 'Training', 'GLOBALG.A.P.', 'FSMS'],
+    metrics: [
+      { value: '15', label: 'Member companies, all certified' },
+      { value: '1', label: 'Industry-wide training curriculum developed' },
+    ],
+    story: { challenge: TO_SUPPLY, whatWeDid: TO_SUPPLY, results: TO_SUPPLY },
+  },
+  {
+    id: 'dutch-embassy-safe-food-systems',
+    title: 'Dutch Embassy Safe Food Systems',
+    partner: 'Embassy of the Netherlands',
+    period: '2021–2023',
+    location: 'Nairobi peri-urban areas',
+    status: 'Safe Food Systems programme',
+    auditor: 'Programme records [source to supply]',
+    summary: 'Market linkages between smallholder farmers and urban buyers in Nairobi’s peri-urban areas.',
+    scope: ['Market linkages', 'Food safety'],
+    metrics: [
+      { value: '70%', label: 'Farmer–buyer repeat transaction rate' },
+    ],
+    story: { challenge: TO_SUPPLY, whatWeDid: TO_SUPPLY, results: TO_SUPPLY },
+  },
   {
     id: 'embu',
     title: 'Embu Organic Macadamia Cluster',

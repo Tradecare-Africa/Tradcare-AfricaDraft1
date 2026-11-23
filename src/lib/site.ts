@@ -65,16 +65,25 @@ export const ecosystemList = DIVISIONS.map((d) => {
   return { ...d, slug, href: `${ECOSYSTEM_PATH}/${slug}`, image: IMG[slug], detail: DIVISIONS_DETAILED[slug] };
 });
 
-export const PROJECT_IMAGES: Record<string, string> = {
-  embu: IMG.macadamia,
-  lari: IMG.gardens,
+/**
+ * Case-study images. Kinale, IDH, FPEA and Dutch Embassy use illustrative photos until real ones are supplied
+ * (`toSupply: true` shows a "[Photo to supply]" note on the case page).
+ */
+export const PROJECT_IMAGES: Record<string, { src: string; alt: string; toSupply?: boolean }> = {
+  kinale: { src: '/images/african-agriculture/kenya-farmland-aerial.jpg', alt: 'Aerial view of smallholder farmland in Kenya (illustrative photo)', toSupply: true },
+  'idh-extension-pilot': { src: '/images/academy_training_field_1793344044305.jpg', alt: 'Trainer leading a field session with smallholder farmers (illustrative photo)', toSupply: true },
+  'fresh-produce-exporters-association': { src: '/images/market_export_packhouse_1793344064517.jpg', alt: 'Packed produce at a cold-chain packhouse (illustrative photo)', toSupply: true },
+  'dutch-embassy-safe-food-systems': { src: '/images/zao_safi_harvest_1793344045547.jpg', alt: 'Farmer with crates of freshly harvested produce (illustrative photo)', toSupply: true },
+  embu: { src: IMG.macadamia, alt: 'Green macadamia nuts growing on a tree' },
+  lari: { src: IMG.gardens, alt: 'Raised vegetable beds on wooden crates at a farm' },
 };
 
-export const projectList = CASE_STUDIES.map((c) => ({
-  ...c,
-  href: `/projects/${c.id}`,
-  image: PROJECT_IMAGES[c.id] ?? IMG.hero,
-}));
+const PROJECT_IMAGE_FALLBACK = { src: IMG.hero, alt: 'Smallholder farms in Kenya (illustrative photo)', toSupply: true };
+
+export const projectList = CASE_STUDIES.map((c) => {
+  const img = PROJECT_IMAGES[c.id] ?? PROJECT_IMAGE_FALLBACK;
+  return { ...c, href: `/projects/${c.id}`, image: img.src, imageAlt: img.alt, imageToSupply: Boolean(img.toSupply) };
+});
 
 export type NavItem = { label: string; href: string; children?: { label: string; href: string }[] };
 

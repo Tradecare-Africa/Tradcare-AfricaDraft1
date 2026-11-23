@@ -149,7 +149,7 @@ export default function HomePage() {
             intro="Independently assessed outcomes and live deployments of the full Tradecare suite across Embu and Kiambu counties." />
           <CardCarousel label="Projects">
             {projectList.map((p) => (
-              <ImageCard key={p.id} href={p.href} image={p.image} imageAlt={p.title} kicker={p.status} title={p.title} text={p.summary} cta="View Project" />
+              <ImageCard key={p.id} href={p.href} image={p.image} imageAlt={p.imageAlt} kicker={p.status} title={p.title} text={p.summary} cta="View Project" />
             ))}
           </CardCarousel>
         </div>
