@@ -20,8 +20,46 @@ export const CONTACT_EXTRA = {
   // TODO(confirm): street address text kept unchanged; confirm it still matches the new pin (-1.2283976, 36.7431617).
 };
 
+/** Strategic Website Guide v1.1, section 3.1. */
 export const MISSION =
-  'To revolutionize domestic and regional food systems by fusing global standards with African realities.';
+  'To transform African agricultural value chains by providing integrated platform solutions that enable farmers, processors and exporters to access premium markets, adopt sustainable production practices and build resilient, profitable businesses.';
+
+/** Strategic Website Guide v1.1, section 3.2. */
+export const VISION =
+  'An African agricultural sector where smallholder farmers, cooperatives and exporters have seamless access to certification, knowledge, data, technical support and market connections through integrated digital platforms.';
+
+/**
+ * Strategic Website Guide v1.1, section 3.3.
+ * Value 1 is reworded: the guide calls Tradecare an accredited certification body, which conflicts
+ * with the agreed T-Cert positioning (software sold to certification bodies). TODO(confirm) wording.
+ */
+export const CORE_VALUES = [
+  {
+    title: 'Integrity and technical excellence',
+    short: 'We hold ourselves to the standards we help others meet.',
+    text: 'We work with integrity, impartiality and technical competence across every product, from field support to the certification software certification bodies rely on.',
+  },
+  {
+    title: 'Customer-centric innovation',
+    short: 'We build what our customers actually need.',
+    text: 'Our services and platforms respond to real customer needs identified through ongoing market engagement, not to technology trends.',
+  },
+  {
+    title: 'Sustainable agriculture',
+    short: 'Healthy soils and profitable farms go together.',
+    text: 'We promote organic and regenerative practices and environmental sustainability as pathways to both ecological health and economic prosperity.',
+  },
+  {
+    title: 'Inclusive economic development',
+    short: 'Smallholder farmers share in the value.',
+    text: 'We prioritise delivery models that include smallholder farmers in value chains, so the economic benefits reach farming communities.',
+  },
+  {
+    title: 'Transparency and data-driven decisions',
+    short: 'Shared evidence leads to better outcomes.',
+    text: 'Transparent data sharing and evidence-based management improve outcomes for everyone in the value chain.',
+  },
+];
 
 export const WHY_CHOOSE_US_INTRO = `With over ${YEARS_IN_OPERATION} years of experience in developing market systems across global and domestic value chains, we bring proven strategies, localized insights, and a track record of real-world impact.`;
 
@@ -45,45 +83,52 @@ export const TRACK_RECORD = [
   { value: '32', label: 'Nutrition Gardens' },
 ];
 
-export const CONSULTING_SERVICES = [
+/**
+ * Programme and research track record. This is experience that shaped the five products,
+ * not a separate service line Tradecare sells.
+ */
+export const PROGRAMME_EXPERIENCE_INTRO =
+  'Before and alongside our five products, Tradecare has worked with the private sector, development partners and research institutions on programmes that improve agricultural markets and food systems, and on research that informs policy. That experience shapes how the products work today.';
+
+export const PROGRAMME_EXPERIENCE = [
   {
-    title: 'Agricultural Extension Services (Mazao Safi Division)',
+    title: 'Agricultural extension programmes',
     summary:
-      'Through our Mazao Safi platform, we deliver next generation agricultural extension and advisory services powered by our Farm Data Pod digital system. Youth-led, tech-enabled, and farmer focused, our network of trained agricultural advisors supported by a core team of technical experts works closely with smallholders to boost productivity, enable compliance with food safety standards, and drive sustainable growth from the ground up.',
+      'Tradecare has delivered youth-led, tech-enabled agricultural extension and advisory programmes with smallholders: trained agricultural advisors, backed by technical experts, working closely with farmers on productivity, food safety compliance and sustainable growth. This experience is now carried forward by Zao Safi, with records kept in Farm Data Pod.',
     points: [
-      'Extension and Advisory Packages: Farm Pod data registration using the RASTA model (Register, Analyze, Share, Train and coach farmers to adjust action on the ground), with e-learning for young graduate extension agents.',
-      'Inputs and Technology Package: pre-competitive partnerships with input and technology providers to improve availability, accessibility and affordability of inputs.',
-      'Aggregation & Market Facilitation Package: commercial buyers sustain demand under result-based extension, lowering costs and improving commercial viability.',
-      'Sustainability Certification Package: implementation services for reaching and maintaining certification through the digital platform.',
+      'Extension and advisory: farm data registration using the RASTA model (Register, Analyse, Share, Train and coach farmers to Act), with e-learning for young graduate extension agents.',
+      'Inputs and technology: pre-competitive partnerships with input and technology providers to improve the availability, accessibility and affordability of inputs.',
+      'Aggregation and market facilitation: commercial buyers sustaining demand under result-based extension, lowering costs and improving commercial viability.',
+      'Sustainability certification preparation: helping farmer groups reach and maintain certification, supported by the digital platform.',
     ],
   },
   {
-    title: 'Research and Impact Studies',
+    title: 'Research and impact studies',
     summary:
-      'We collaborate with development partners and private sector actors to conduct actionable research and in-depth market system diagnostics across agricultural sectors. Our impact studies go beyond data—they fuel evidence-based policymaking, strategic investment decisions, and scalable interventions that improve livelihoods, optimize value chains, and accelerate agri-sector transformation across Africa.',
+      'Tradecare has carried out actionable research and market system diagnostics with development partners, universities and private sector actors. The studies have informed policy, investment decisions and interventions that improve livelihoods and value chains.',
     points: [
-      'Research partner to major development research organizations, universities and the private sector.',
+      'Research partner to development research organisations, universities and the private sector.',
       'Research in agriculture, renewable energy, and water for productive use.',
-      'Topics include gender, food safety, environmental and social compliance, inclusivity, skills development, and labour.',
+      'Topics include gender, food safety, environmental and social compliance, inclusivity, skills development and labour.',
     ],
   },
   {
-    title: 'Implementation of Agrarian Projects',
+    title: 'Agrarian programme implementation',
     summary:
-      'From concept to execution, we design and implement large-scale agricultural programs that create real impact for farmers, agribusinesses, and communities. In partnership with development organizations, we focus on projects that strengthen agri-SMEs, streamline supply chains, build institutional capacity, and deliver long-term results in food system resilience, compliance, and inclusive market access.',
+      'With development organisations, Tradecare has designed and implemented agricultural programmes that strengthen agri-SMEs, organise supply chains, build institutional capacity, and improve food system resilience, compliance and market access.',
     points: [
-      'Helping SMEs organize their supply chains, build long-term connections to farmers and other suppliers, and optimize internal systems.',
-      'Food systems for peri-urban dwellers (nutrition and kitchen gardens), institutions (companies and schools), and slum dwellers.',
-      'Environmental Social Governance (ESG) strategy design for companies.',
+      'Helping SMEs organise their supply chains, build long-term links with farmers and other suppliers, and improve internal systems.',
+      'Food systems for peri-urban households (nutrition and kitchen gardens), institutions (companies and schools) and informal settlements.',
+      'Environmental, Social and Governance (ESG) strategy design for companies.',
     ],
   },
   {
-    title: 'Agri-Nutrition Gardens Construction & Implementation',
+    title: 'Agri-nutrition gardens',
     summary:
-      'Our innovative Agri-Nutrition Garden model is engineered for food security and water efficiency. Each garden features a smart base-reservoir irrigation system that stores water for gradual crop uptake, ensuring high-yield, nutrient-rich produce even in water-scarce settings. These gardens support household nutrition, empower women and youth, and serve as practical learning labs in schools and communities.',
+      'Tradecare has built agri-nutrition gardens designed for food security and water efficiency. Each garden has a base-reservoir irrigation system that stores water for gradual crop uptake, giving nutritious produce even where water is scarce. The gardens support household nutrition, involve women and youth, and serve as learning sites in schools and communities.',
     points: [
-      'Kitchen gardens for urban and peri-urban dwellings: fresh, nutritious produce at the doorstep, improving food security and cutting food spending.',
-      'Nutrition gardens for schools and institutions: base water reservoir feeding crops by capillary action through an irrigation wick; package includes quality seedlings, organic and biological inputs, a production manual, and access to the Mazao Safi e-learning platform.',
+      'Kitchen gardens for urban and peri-urban homes: fresh produce at the doorstep, improving food security and cutting food spending.',
+      'Nutrition gardens for schools and institutions: a base water reservoir feeds crops through an irrigation wick; each package included quality seedlings, organic and biological inputs, a production manual and access to e-learning.',
     ],
   },
 ];
@@ -101,16 +146,30 @@ export const RESEARCH_PORTFOLIO = [
 
 /** "Our Partners & Network" (About page). Replaced the former "Subsidiaries" section. */
 export const PARTNER_NETWORK_INTRO =
-  'Tradecare does not work alone. We collaborate with certification bodies, buyers, universities and producer groups so that every farmer we train can be assured, traced and sold to a buyer who pays for quality.';
+  'Tradecare does not work alone. We work with certification bodies, development partners, industry associations, universities and buyers so that farmers can be trained, supported, traced, certified and sold to buyers who pay for quality.';
+
+/** Partner tiles for Home and About. `logo` only where a file exists in public/images; others render as text tiles. */
+export const PARTNERS: { name: string; role: string; logo?: string; href?: string }[] = [
+  { name: 'React Cert Africa', role: 'Certification body that uses T-Cert', logo: '/images/blog/react cert logo.png', href: 'https://www.reactcertafrica.com' },
+  { name: 'IDH', role: 'Programme partner' },
+  { name: 'Embassy of the Netherlands', role: 'Programme partner' },
+  { name: 'Fresh Produce Exporters Association', role: 'Industry partner' },
+  { name: 'Jungle Nuts', role: 'Value chain partner' },
+  { name: 'Wageningen University', role: 'Research and education partner' },
+  { name: 'Meru University', role: 'Research and education partner' },
+  { name: 'Carrefour Kenya', role: 'Retail buyer' },
+  { name: 'QuickMart', role: 'Retail buyer' },
+];
 
 export const PARTNER_NETWORK = [
   {
     name: 'React Cert Africa',
-    role: 'Certification partner',
+    role: 'Certification body that uses T-Cert',
     image: '/images/blog/react cert logo.png',
     href: 'https://www.reactcertafrica.com',
     points: [
-      'Independent product and management system certification body, operating since 2017.',
+      'Independent product and management system certification body, operating since 2017 (React Cert Africa’s own history).',
+      'Uses T-Cert, Tradecare’s certification management software, to run its certification work.',
       'Accredited to a combined management system of ISO/IEC 17021:2015 and ISO/IEC 17065:2012.',
       'Certifies against ISO 9001, ISO 14000, ISO 22000, GLOBALG.A.P. Integrated Farm Assurance (IFA), KS 17058 Part II and Chain of Custody.',
       'Approval to offer FSSC 22000 in progress.',
