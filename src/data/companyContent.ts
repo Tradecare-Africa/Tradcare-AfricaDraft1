@@ -218,3 +218,37 @@ export const WIDER_TEAM = [
   { name: 'Owen Francis', role: 'Technical Engineer', image: '/images/team/2.png' },
   { name: 'Stanley Muhuhi', role: 'Agronomist', image: '/images/team/5.png' },
 ];
+
+/* ── Home page content (design file "TA · Home · Desktop" and Strategic Website Guide v1.1) ── */
+
+export const HOME_PROBLEMS = [
+  { title: 'Too many providers.', text: 'Farmers juggle trainers, buyers, auditors and apps that never talk to each other.' },
+  { title: 'Proof is hard.', text: 'Buyers and EU rules demand records most farms cannot produce.' },
+  { title: 'Value is lost.', text: 'Without data or certification, good produce sells below its worth.' },
+];
+
+/** Guide 8.4 Data Flow Architecture. */
+export const DATA_FLOWS = [
+  { from: 'T-Cert', to: 'Farm Data Pod', what: 'Certification status, audit findings, compliance requirements' },
+  { from: 'Farm Data Pod', to: 'T-Cert', what: 'Farm records, activity logs, pre-audit documentation' },
+  { from: 'Farm Data Pod', to: 'Tradecare Market', what: 'Traceability data, quality records, verified origins' },
+  { from: 'Tradecare Academy', to: 'All products', what: 'Training completion status, credential verification' },
+  { from: 'Zao Safi', to: 'Farm Data Pod', what: 'Extension visit records, recommendations, soil tests' },
+  { from: 'All products', to: 'Tradecare dashboard', what: 'Aggregated statistics and impact metrics' },
+];
+
+/** Guide 4.4 Traditional vs. Control Tower Approach. */
+export const CONTROL_TOWER_COMPARISON = [
+  { traditional: 'Multiple service providers with no coordination', tower: 'Single integrated platform with unified governance' },
+  { traditional: 'Fragmented data across disconnected systems', tower: 'Shared data architecture enabling cross-service insights' },
+  { traditional: 'Farmer manages multiple relationships', tower: 'Single relationship with comprehensive support' },
+  { traditional: 'Inconsistent service quality', tower: 'Standardised excellence across all touchpoints' },
+  { traditional: 'Limited visibility into operations', tower: 'End-to-end transparency and traceability' },
+];
+
+/** Placeholders from the design. Replace with real, approved quotes. */
+export const TESTIMONIALS = [
+  { quote: '[Quote — to collect]. One or two sentences from an exporter about the result they got.', name: '[Name]', role: '[Role, organisation]', type: 'Exporter' },
+  { quote: '[Quote — to collect]. One or two sentences from a cooperative leader about the result they got.', name: '[Name]', role: '[Role, organisation]', type: 'Cooperative leader' },
+  { quote: '[Quote — to collect]. One or two sentences from a development partner about the result they got.', name: '[Name]', role: '[Role, organisation]', type: 'Development partner' },
+];
