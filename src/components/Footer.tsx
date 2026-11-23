@@ -28,7 +28,7 @@ export function Footer() {
               </li>
             ))}
           </ul>
-          <p className="mt-6 text-xs">Certification issued independently by TCert · Independent Standards Body</p>
+          <p className="mt-6 text-xs">T-Cert is Tradecare’s certification management software for certification bodies.</p>
         </div>
 
         <div>

@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? {
         title: `${d.detail.name} · Service Ecosystem`,
         description: d.detail.heroSubheadline,
-        openGraph: { title: `${d.detail.name} · TradeCare Africa Service Ecosystem`, description: d.detail.heroSubheadline },
+        openGraph: { title: `${d.detail.name} · Tradecare Africa Service Ecosystem`, description: d.detail.heroSubheadline },
       }
     : {};
 }

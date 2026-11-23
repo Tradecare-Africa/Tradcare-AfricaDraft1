@@ -49,7 +49,7 @@ export const CONSULTING_SERVICES = [
   {
     title: 'Agricultural Extension Services (Mazao Safi Division)',
     summary:
-      'Through our Mazao Safi platform, we deliver next generation agricultural extension and advisory services powered by our FarmDataPod digital system. Youth-led, tech-enabled, and farmer focused, our network of trained agricultural advisors supported by a core team of technical experts works closely with smallholders to boost productivity, enable compliance with food safety standards, and drive sustainable growth from the ground up.',
+      'Through our Mazao Safi platform, we deliver next generation agricultural extension and advisory services powered by our Farm Data Pod digital system. Youth-led, tech-enabled, and farmer focused, our network of trained agricultural advisors supported by a core team of technical experts works closely with smallholders to boost productivity, enable compliance with food safety standards, and drive sustainable growth from the ground up.',
     points: [
       'Extension and Advisory Packages: Farm Pod data registration using the RASTA model (Register, Analyze, Share, Train and coach farmers to adjust action on the ground), with e-learning for young graduate extension agents.',
       'Inputs and Technology Package: pre-competitive partnerships with input and technology providers to improve availability, accessibility and affordability of inputs.',
@@ -101,7 +101,7 @@ export const RESEARCH_PORTFOLIO = [
 
 /** "Our Partners & Network" (About page). Replaced the former "Subsidiaries" section. */
 export const PARTNER_NETWORK_INTRO =
-  'TradeCare does not work alone. We collaborate with certification bodies, buyers, universities and producer groups so that every farmer we train can be assured, traced and sold to a buyer who pays for quality.';
+  'Tradecare does not work alone. We collaborate with certification bodies, buyers, universities and producer groups so that every farmer we train can be assured, traced and sold to a buyer who pays for quality.';
 
 export const PARTNER_NETWORK = [
   {

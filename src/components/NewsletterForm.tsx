@@ -5,7 +5,7 @@ import { useState } from 'react';
 // Front-end only: wire `onSubmit` to your mailing-list provider.
 export function NewsletterForm() {
   const [done, setDone] = useState(false);
-  if (done) return <p className="text-sm text-white">Thank you — you are subscribed to TradeCare updates.</p>;
+  if (done) return <p className="text-sm text-white">Thank you — you are subscribed to Tradecare updates.</p>;
   return (
     <form onSubmit={(e) => { e.preventDefault(); setDone(true); }} className="space-y-3">
       <p className="text-sm">Updates on our hubs, certification and market offtake.</p>

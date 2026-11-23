@@ -15,7 +15,7 @@ export default function ProjectsPage() {
       <section className="section">
         <div className="container-site">
           <SectionTitle eyebrow="Case Studies" title="Embu & Lari"
-            intro="Independently assessed outcomes and live deployments of the full TradeCare suite." />
+            intro="Independently assessed outcomes and live deployments of the full Tradecare suite." />
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {projectList.map((p) => (
               <ImageCard key={p.id} href={p.href} image={p.image} kicker={p.status} title={p.title} text={p.summary} cta="View Project" />

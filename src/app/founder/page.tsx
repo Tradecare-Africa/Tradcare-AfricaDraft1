@@ -10,12 +10,12 @@ import { SectionTitle } from '@/components/SectionTitle';
 export const metadata: Metadata = {
   title: 'Our Founder: Joyce Wambui Gema',
   description:
-    'Joyce Wambui Gema founded TradeCare Africa in 2014 to run the whole agricultural supply chain for Kenyan smallholder farmers under one company.',
+    'Joyce Wambui Gema founded Tradecare Africa in 2014 to run the whole agricultural supply chain for Kenyan smallholder farmers under one company.',
 };
 
 const MILESTONES = [
-  { year: '2014', text: 'Founded TradeCare Africa' },
-  { year: '2017', text: 'Established TCert, independent assurance' },
+  { year: '2014', text: 'Founded Tradecare Africa' },
+  { year: '2016', text: 'Practical training project with Wageningen & Meru Universities begins' },
   { year: '2019', text: 'IDH Embu macadamia study: +245% net income' },
   { year: '2023', text: 'Agricultural Consultancy Award winner' },
 ];
@@ -30,7 +30,7 @@ export default function FounderPage() {
         <div className="container-site grid items-start gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <div className="relative aspect-[37/44] overflow-hidden rounded-2xl shadow-lg">
-              <Image quality={90} src={IMG.founder} alt={`${f.name}, ${f.role} of TradeCare Africa`} fill priority
+              <Image quality={90} src={IMG.founder} alt={`${f.name}, ${f.role} of Tradecare Africa`} fill priority
                 sizes="(min-width:1024px) 40vw, 100vw" className="object-cover object-top" />
             </div>
             <div className="card mt-6 p-5">

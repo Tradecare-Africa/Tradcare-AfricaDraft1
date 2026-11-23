@@ -90,7 +90,7 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     id: 'academy',
     stepNumber: 1,
     verb: 'TRAIN',
-    name: 'TradeCare Academy',
+    name: 'Tradecare Academy',
     subtitle: 'Human Capital & Market Standards Extension',
     tagline: 'We build the people who can meet the standard.',
     heroHeadline: 'Training That Meets The Standard The Market Demands',
@@ -99,7 +99,7 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     accentBg: '#E3EEF7',
     textColor: '#012A4A',
     badgeText: 'Stage 01 · Human Capital Engine',
-    overview: 'In Kenya, over 8 million smallholders face tightening export audits and supermarket standards, yet fewer than 5,000 public extension officers exist—a ratio of 1:1,600 mandated merely for subsistence yields. TradeCare Academy turns agriculture graduates into resident commercial agronomists stationed inside community hubs, delivering continuous field-level education.',
+    overview: 'In Kenya, over 8 million smallholders face tightening export audits and supermarket standards, yet fewer than 5,000 public extension officers exist—a ratio of 1:1,600 mandated merely for subsistence yields. Tradecare Academy turns agriculture graduates into resident commercial agronomists stationed inside community hubs, delivering continuous field-level education.',
 
     services: [
       {
@@ -107,7 +107,7 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
         description: 'Rigorous 6-month intensive field immersion transforming university agriculture graduates into certified resident agronomists capable of managing farm typologies and supermarket compliance.',
         deliverables: [
           'Dual theoretical & practical certification with Meru University',
-          'Field deployment to sedentary Zao Safi Hubs at 1:50 coaching ratio',
+          'Field deployment to Zao Safi hubs at 1:50 coaching ratio',
           'Proficiency in RASTA agronomic registration & global export MRLs',
         ],
         pricingModel: 'Cross-subsidized through hub operations & commercial offtake',
@@ -155,7 +155,7 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
         persona: 'Kenyan Agriculture Graduates',
         description: 'BSc and Diploma holders seeking hands-on commercial experience, agronomic leadership, and structured employment.',
         keyNeed: 'Bridging university theory into practical, market-aligned commercial farming skills.',
-        solutionProvided: 'Full fellowship, field residency in Zao Safi Hubs, and certified accreditation.',
+        solutionProvided: 'Full fellowship, field residency in Zao Safi hubs, and certified accreditation.',
       },
       {
         persona: 'Smallholder Farmer Cooperatives',
@@ -173,25 +173,25 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     howItIntegrates: [
       {
         targetDivisionId: 'zaosafi',
-        targetDivisionName: 'Zao Safi Hub (Produce)',
+        targetDivisionName: 'Zao Safi (Produce)',
         direction: 'passes_to',
-        description: 'Graduates and trained farmers immediately staff and populate the Zao Safi Hub, executing daily field coaching under the 1:50 agronomist ratio.',
+        description: 'Graduates and trained farmers immediately staff and populate the Zao Safi, executing daily field coaching under the 1:50 agronomist ratio.',
       },
       {
         targetDivisionId: 'farmdatapod',
-        targetDivisionName: 'FarmDataPod (Digitise)',
+        targetDivisionName: 'Farm Data Pod (Digitise)',
         direction: 'receives_from',
-        description: 'FarmDataPod streams real-time regulatory shifts (EUDR, pesticide MRL revisions) to instantly update Academy courseware.',
+        description: 'Farm Data Pod streams real-time regulatory shifts (EUDR, pesticide MRL revisions) to instantly update Academy courseware.',
       },
       {
         targetDivisionId: 'tcert',
-        targetDivisionName: 'TCert (Assure)',
+        targetDivisionName: 'T-Cert (Assure)',
         direction: 'passes_to',
-        description: 'Farmer competency scoring and verified training attendance records flow into TCert as mandatory compliance evidence.',
+        description: 'Training completion status and credentials can be checked in T-Cert by auditors at certification bodies as evidence of farmer competence.',
       },
       {
         targetDivisionId: 'market',
-        targetDivisionName: 'TradeCare Market (Connect)',
+        targetDivisionName: 'Tradecare Market (Connect)',
         direction: 'receives_from',
         description: 'Premium buyer quality rejections or emerging market crop preferences feed backward into next season’s curriculum design.',
       },
@@ -203,13 +203,13 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     },
     metrics: [
       { value: '+35–56%', label: 'Empirical Yield Gain', source: 'Quasi-experimental study, 1,396 households (2025)' },
-      { value: '1:50', label: 'Resident Agronomist Ratio', source: 'TradeCare sedentary hub standard' },
+      { value: '1:50', label: 'Resident Agronomist Ratio', source: 'Tradecare sedentary hub standard' },
       { value: '2 Top Universities', label: 'Academic Partners', source: 'Wageningen & Meru University' },
     ],
     faq: [
       {
-        q: 'How does TradeCare Academy differ from typical government extension?',
-        a: 'Government extension in Kenya averages 1 officer for 1,600 farmers and focuses solely on basic subsistence food security. TradeCare Academy embeds graduate agronomists at a 1:50 ratio inside commercial hubs, coaching specifically to international buyer audit standards.',
+        q: 'How does Tradecare Academy differ from typical government extension?',
+        a: 'Government extension in Kenya averages 1 officer for 1,600 farmers and focuses solely on basic subsistence food security. Tradecare Academy embeds graduate agronomists at a 1:50 ratio inside commercial hubs, coaching specifically to international buyer audit standards.',
       },
       {
         q: 'What does "priced on results, not attendance" mean?',
@@ -222,16 +222,16 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     id: 'zaosafi',
     stepNumber: 2,
     verb: 'PRODUCE',
-    name: 'Zao Safi Extension (Hub)',
-    subtitle: 'On-Farm Production & Resident Agronomy',
+    name: 'Zao Safi',
+    subtitle: 'Hub-Based Field Support, Produce Buying & Sales',
     tagline: 'We grow the crop to it, farm by farm.',
     heroHeadline: 'Transforming Smallholder Fields Into Commercial-Grade Producers',
-    heroSubheadline: 'Training changes what a farmer knows; only continuous presence changes what a farmer does. Zao Safi Hubs deploy resident agronomists and the proprietary RASTA methodology to close the 0.5t to 8t marketable surplus gap.',
+    heroSubheadline: 'Zao Safi gives the farmers it works with hub-based field support: resident agronomists using the RASTA method. It buys their produce and sells it under the Zao Safi name, as a wing under Tradecare Market. Farmers keep ownership of their produce, and it stays traceable to the farmer.',
     brandColor: '#076333', // La Salle Green (Official Produce Palette)
     accentBg: '#FFFCE1', // Light Yellow Tint
     textColor: '#1B2E1F',
     badgeText: 'Stage 02 · Field Production Engine',
-    overview: 'A smallholder producing 0.5 tons of surplus cannot compete with commercial estates producing 8 tons on the same acreage. Off-site training stops at the farm gate; the daily decisions that make or break a crop happen between sporadic visits. Zao Safi Hubs establish sedentary, hub-and-spoke production centers staffed by resident agronomists who coach farmers every step of the season.',
+    overview: 'A smallholder producing 0.5 tons of surplus cannot compete with commercial estates producing 8 tons on the same acreage. Off-site training stops at the farm gate; the daily decisions that make or break a crop happen between sporadic visits. Zao Safi places resident agronomists in hubs close to the farmers it works with, coaching every step of the season with the RASTA method. Zao Safi then buys the produce and sells it under the Zao Safi name, as a wing under Tradecare Market, with every lot traceable to the farmer who grew it.',
 
     services: [
       {
@@ -252,7 +252,7 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
           'Continuous benchmarking against commercial estate yield targets',
           'Progressive elevation of farmer tier classifications cycle after cycle',
         ],
-        pricingModel: 'Standard operating procedure across all Zao Safi Hubs',
+        pricingModel: 'Standard operating procedure across all Zao Safi hubs',
       },
       {
         title: 'Central Demonstration & Input Aggregation Hubs',
@@ -264,11 +264,21 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
         ],
         pricingModel: 'Recovered through cross-subsidy and produce facilitation',
       },
+      {
+        title: 'Produce Buying & Sales under the Zao Safi Name',
+        description: 'Zao Safi buys produce from the farmers it supports and sells it under the Zao Safi name, as a wing under Tradecare Market.',
+        deliverables: [
+          'A buyer for graded produce from supported farmers',
+          'Sales to retail, wholesale and institutional buyers under the Zao Safi name',
+          'Every lot traceable to the farmer who grew it',
+        ],
+        pricingModel: 'Produce purchase price agreed with farmers [terms to supply]',
+      },
     ],
     benefits: [
       {
         stakeholder: 'Smallholder Farmers',
-        impact: 'Triple marketable surplus yields from 0.5 tons toward commercial levels while retaining 100% crop title.',
+        impact: 'Triple marketable surplus yields from 0.5 tons toward commercial levels while keeping ownership of their produce.',
         metric: '3× Productivity Surge',
       },
       {
@@ -287,7 +297,7 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
         persona: 'Horticulture & Vegetable Cooperatives',
         description: 'Farming groups growing French beans, snow peas, avocados, or macadamia whose members lack consistent field guidance.',
         keyNeed: 'Achieving consistent export grade volume and passing chemical residue testing.',
-        solutionProvided: 'Turnkey Zao Safi Hub establishment with dedicated resident agronomists.',
+        solutionProvided: 'Zao Safi hub-based field support with dedicated resident agronomists, and a buyer for the produce.',
       },
       {
         persona: 'Commercial Food Processors & Exporters',
@@ -305,47 +315,51 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     howItIntegrates: [
       {
         targetDivisionId: 'academy',
-        targetDivisionName: 'TradeCare Academy (Train)',
+        targetDivisionName: 'Tradecare Academy (Train)',
         direction: 'receives_from',
-        description: 'Zao Safi Hubs are staffed exclusively by graduates trained and certified through TradeCare Academy.',
+        description: 'Zao Safi hubs are staffed by graduates trained through Tradecare Academy.',
       },
       {
         targetDivisionId: 'farmdatapod',
-        targetDivisionName: 'FarmDataPod (Digitise)',
+        targetDivisionName: 'Farm Data Pod (Digitise)',
         direction: 'passes_to',
-        description: 'Every single RASTA observation, input record, and yield event captured by the agronomist is pushed directly into FarmDataPod.',
+        description: 'Every single RASTA observation, input record, and yield event captured by the agronomist is pushed directly into Farm Data Pod.',
       },
       {
         targetDivisionId: 'tcert',
-        targetDivisionName: 'TCert (Assure)',
+        targetDivisionName: 'T-Cert (Assure)',
         direction: 'passes_to',
-        description: 'Zao Safi’s rigorous adherence to protocols provides the primary evidence basis for group certification audits.',
+        description: 'Extension visit records reach T-Cert through Farm Data Pod, so the farmers Zao Safi supports arrive at audits prepared.',
       },
       {
         targetDivisionId: 'market',
-        targetDivisionName: 'TradeCare Market (Connect)',
+        targetDivisionName: 'Tradecare Market (Connect)',
         direction: 'passes_to',
-        description: 'Graded, harvested produce carrying the Zao Safi quality mark is pooled for trade matching and refrigerated transport.',
+        description: 'Zao Safi buys graded produce from the farmers it supports and sells it under the Zao Safi name through Tradecare Market, of which it is a wing.',
       },
     ],
     uniqueCta: {
-      primaryLabel: 'Establish a Zao Safi Hub',
+      primaryLabel: 'Work with Zao Safi',
       secondaryLabel: 'Request Hub Feasibility Study',
-      formCategory: 'Hub Establishment',
+      formCategory: 'Zao Safi',
     },
     metrics: [
       { value: '0.5t → 8t', label: 'Surplus Yield Gap Closed', source: 'TCA-BUD-MSCT-001 tier definitions' },
-      { value: '144 / 275', label: 'Active RASTA Producers in Lari', source: 'TradeCare Kiambu deployment' },
-      { value: '15 Months', label: 'Timeline to Hub Profitability', source: 'TradeCare operating plan' },
+      { value: '144 / 275', label: 'Active RASTA Producers in Lari', source: 'Tradecare Kiambu deployment' },
+      { value: '15 Months', label: 'Timeline to Hub Profitability', source: 'Tradecare operating plan' },
     ],
     faq: [
       {
         q: 'What is the RASTA methodology?',
-        a: 'RASTA stands for Register, Analyse, Share, Train, and Act. It is TradeCare’s proprietary cyclical field coaching method where agronomists continuously record field data, identify performance gaps against tier benchmarks, share insights with the farmer, provide targeted micro-training, and guide immediate corrective action.',
+        a: 'RASTA stands for Register, Analyse, Share, Train, and Act. It is Tradecare’s proprietary cyclical field coaching method where agronomists continuously record field data, identify performance gaps against tier benchmarks, share insights with the farmer, provide targeted micro-training, and guide immediate corrective action.',
       },
       {
-        q: 'Do farmers lose ownership of their land or crop in a Zao Safi Hub?',
-        a: 'Never. TradeCare Africa’s foundational mandate is that farmers retain 100% title and ownership of their land and harvest. We provide the agronomic infrastructure, digital ledger, and market linkage so they capture maximum commercial value.',
+        q: 'Do farmers keep ownership of their produce?',
+        a: 'Yes. Farmers keep ownership of their land and their produce, and every lot stays traceable to the farmer who grew it. Zao Safi provides the hub-based field support, buys the produce and sells it under the Zao Safi name.',
+      },
+      {
+        q: 'How does Zao Safi relate to Tradecare Market?',
+        a: 'Zao Safi is a wing under Tradecare Market. It buys produce from the farmers it supports and sells it under the Zao Safi name.',
       },
     ],
   },
@@ -354,16 +368,16 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     id: 'farmdatapod',
     stepNumber: 3,
     verb: 'DIGITISE',
-    name: 'Farm Data pod',
+    name: 'Farm Data Pod',
     subtitle: 'Bi-Directional Agricultural Intelligence Backbone',
     tagline: 'We record it — and read the market back.',
     heroHeadline: 'Two-Way Digital Backbone Linking Farm Plots With Global Markets',
-    heroSubheadline: 'Paper records do not qualify under EUDR and retailer residue audits. Farm Data pod carries verified farm evidence outward to certifiers, and real-time market prices, buyer specs, and rule changes inward to farmers.',
+    heroSubheadline: 'Paper records do not qualify under EUDR and retailer residue audits. Farm Data Pod carries verified farm evidence outward to certifiers, and real-time market prices, buyer specs, and rule changes inward to farmers.',
     brandColor: '#4C7338', // Turf Green (Official FDP Digitise Palette)
     accentBg: '#E6F0E3', // Tint 10%
     textColor: '#2E3233',
     badgeText: 'Stage 03 · Digital Compliance Spine',
-    overview: 'Most Kenyan farms hold no spray, input, or yield history—leaving them defenseless during buyer audits and completely cut off from formal markets. Furthermore, European Union Deforestation Regulation (EUDR) mandates exact GPS polygon plot geolocations, while retailers demand digital spray traceability. Farm Data pod captures every RASTA entry at source, turning invisible smallholder labor into verifiable institutional data.',
+    overview: 'Most Kenyan farms hold no spray, input, or yield history—leaving them defenseless during buyer audits and completely cut off from formal markets. Furthermore, European Union Deforestation Regulation (EUDR) mandates exact GPS polygon plot geolocations, while retailers demand digital spray traceability. Farm Data Pod captures every RASTA entry at source, turning invisible smallholder labor into verifiable institutional data.',
 
     services: [
       {
@@ -384,7 +398,7 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
           'Automated spray clearance countdown preventing premature harvesting',
           'Instant tamper-evident export audit report generation',
         ],
-        pricingModel: 'Included in Farm Data pod enterprise platform tier',
+        pricingModel: 'Included in Farm Data Pod enterprise platform tier',
       },
       {
         title: 'Two-Way Market Intelligence Feed',
@@ -419,13 +433,13 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
         persona: 'Export Packhouses & Logistics Hubs',
         description: 'Exporters shipping fresh produce to Europe, the UK, or the Middle East facing stringent digital documentation mandates.',
         keyNeed: 'Automating EUDR plot geolocation and spray ledgers without hiring armies of manual data clerks.',
-        solutionProvided: 'Farm Data pod digital compliance suite with instant audit trail generation.',
+        solutionProvided: 'Farm Data Pod digital compliance suite with instant audit trail generation.',
       },
       {
         persona: 'Agricultural Cooperatives & Federations',
         description: 'Cooperative societies needing modern management software to track member inputs, yields, and payments.',
         keyNeed: 'A rugged system that works reliably offline in rural areas and synchronizes with mobile devices.',
-        solutionProvided: 'Turnkey Farm Data pod deployment with resident agronomist integration.',
+        solutionProvided: 'Turnkey Farm Data Pod deployment with resident agronomist integration.',
       },
       {
         persona: 'Impact Investors & Carbon Offset Certifiers',
@@ -437,47 +451,47 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     howItIntegrates: [
       {
         targetDivisionId: 'zaosafi',
-        targetDivisionName: 'Zao Safi Hub (Produce)',
+        targetDivisionName: 'Zao Safi (Produce)',
         direction: 'receives_from',
         description: 'Pulls raw field observations directly from agronomists executing the RASTA cycle on the ground.',
       },
       {
         targetDivisionId: 'academy',
-        targetDivisionName: 'TradeCare Academy (Train)',
+        targetDivisionName: 'Tradecare Academy (Train)',
         direction: 'passes_to',
         description: 'Pushes regulatory rule changes to Academy course creators so training modules update dynamically.',
       },
       {
         targetDivisionId: 'tcert',
-        targetDivisionName: 'TCert (Assure)',
+        targetDivisionName: 'T-Cert (Assure)',
         direction: 'passes_to',
-        description: 'Serves as the unalterable evidentiary spine for TCert auditors—eliminating the need to reconstruct paper records.',
+        description: 'Sends farm records, activity logs and pre-audit documentation to T-Cert, so auditors at certification bodies do not have to reconstruct paper records.',
       },
       {
         targetDivisionId: 'market',
-        targetDivisionName: 'TradeCare Market (Connect)',
+        targetDivisionName: 'Tradecare Market (Connect)',
         direction: 'passes_to',
-        description: 'Supplies verified volume availability and quality specifications to registered buyers on TradeCare Market.',
+        description: 'Supplies verified volume availability and quality specifications to registered buyers on Tradecare Market.',
       },
     ],
     uniqueCta: {
-      primaryLabel: 'Request Farm Data pod Demo',
+      primaryLabel: 'Request Farm Data Pod Demo',
       secondaryLabel: 'EUDR Compliance Assessment',
-      formCategory: 'FarmDataPod',
+      formCategory: 'Farm Data Pod',
     },
     metrics: [
       { value: '100%', label: 'Farmer Consent & GPS Capture', source: 'Lari Horticulture Cooperative deployment' },
       { value: '26 Apr 2025', label: 'EU Residue Reg In Force', source: 'EU Official Journal Reg. 2024/2004' },
-      { value: 'US$6,000/yr', label: 'Cooperative License Benchmark', source: 'TradeCare commercial price book' },
+      { value: 'US$6,000/yr', label: 'Cooperative License Benchmark', source: 'Tradecare commercial price book' },
     ],
     faq: [
       {
-        q: 'Does Farm Data pod require constant internet connectivity in rural farms?',
-        a: 'No. Farm Data pod is built mobile-first with offline-first synchronization. Resident agronomists log data and capture GPS plot boundaries even in remote fields without cellular reception; the app automatically syncs when reconnecting to hub Wi-Fi or mobile data.',
+        q: 'Does Farm Data Pod require constant internet connectivity in rural farms?',
+        a: 'No. Farm Data Pod is built mobile-first with offline-first synchronization. Resident agronomists log data and capture GPS plot boundaries even in remote fields without cellular reception; the app automatically syncs when reconnecting to hub Wi-Fi or mobile data.',
       },
       {
-        q: 'How does Farm Data pod prepare farmers for EUDR?',
-        a: 'The EU Deforestation Regulation requires polygon geolocation for all plots and documented proof that the land was not deforested after December 31, 2020. Farm Data pod captures the exact boundary polygon, cross-references historical satellite data, and formats the submission packet required by European customs.',
+        q: 'How does Farm Data Pod prepare farmers for EUDR?',
+        a: 'The EU Deforestation Regulation requires polygon geolocation for all plots and documented proof that the land was not deforested after December 31, 2020. Farm Data Pod captures the exact boundary polygon, cross-references historical satellite data, and formats the submission packet required by European customs.',
       },
     ],
   },
@@ -486,129 +500,129 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     id: 'tcert',
     stepNumber: 4,
     verb: 'ASSURE',
-    name: 'TCert',
-    subtitle: 'Independent Certification Authority & Standards Body',
-    tagline: 'We certify it, independently.',
-    heroHeadline: 'Accredited Certification That Unlocks Premium Global Offtake',
-    heroSubheadline: 'Buyers do not buy a certificate; they buy confidence in the production system that created the crop. Operating since 2017 with independent accredited assurance on the international FLOCERT model.',
-    brandColor: '#407E8C', // Teal (Official TCert Palette)
+    name: 'T-Cert',
+    subtitle: 'Certification Management Software for Certification Bodies',
+    tagline: 'Manage certification and audits in one system.',
+    heroHeadline: 'Certification Management Software Built for Certification Bodies',
+    heroSubheadline: 'T-Cert is certification management software (SaaS) built and owned by Tradecare. Certification bodies use it to schedule and run audits, assign auditors, keep certification records, generate certificates and track the certification status of every client.',
+    brandColor: '#407E8C', // Teal (Official T-Cert Palette)
     accentBg: '#E8F2F3', // Tint 10%
-    textColor: '#083A4F', // Navy (Official TCert Text)
-    badgeText: 'Stage 04 · Independent Certification Authority',
-    overview: 'A farmer’s own declaration opens no formal retail doors. Supermarkets, exporters, and international regulators demand an accredited certificate issued by an independent certification body. However, legacy certification was engineered for 500-acre colonial estates—a smallholder cannot bear that administrative cost alone. TCert utilizes verified Farm Data pod digital evidence and smallholder group certification to make world-class assurance affordable.',
+    textColor: '#083A4F', // Navy (Official T-Cert Text)
+    badgeText: 'Stage 04 · Certification Management Software',
+    overview: 'Certification bodies run on audit plans, auditor calendars, checklists, findings, corrective actions and certificates, and most of it still lives in spreadsheets, email and paper files. T-Cert brings that work into one system. It does not certify anyone itself: certification decisions stay with the certification body that uses it. React Cert Africa is one certification body that uses T-Cert. Because T-Cert connects to Farm Data Pod, farm records and pre-audit documentation can reach the auditor without being rebuilt on paper.',
     services: [
       {
-        title: 'GLOBALG.A.P. & Smallholder Group Certification (Option 2)',
-        description: 'Accredited auditing and certification for farmer cooperatives under Internal Control Systems (ICS), reducing individual smallholder audit costs by over 75%.',
+        title: 'Audit Scheduling & Workflows',
+        description: 'Plan audits, follow every step from application to decision, and keep each client’s certification cycle on track.',
         deliverables: [
-          'Pre-audit gap analysis using Farm Data pod digital records',
-          'Quality Management System (QMS) audit for cooperative ICS managers',
-          'Accredited GLOBALG.A.P. certificate issuance recognized by European retailers',
+          'Audit calendar and scheduling across clients, sites and standards',
+          'Configurable workflows from application through audit to certification decision',
+          'Reminders for surveillance and recertification audits',
         ],
-        pricingModel: 'US$2,800 certifiable operation + annual surveillance fee',
+        pricingModel: 'SaaS subscription for certification bodies [pricing to supply]',
       },
       {
-        title: 'Organic & Regenerative Agriculture Certification',
-        description: 'Rigorous organic verification compliant with East African Organic Standards (EAOPS), EU Organic regulations, and USDA NOP requirements.',
+        title: 'Auditor Assignment & Records',
+        description: 'Assign qualified auditors to each audit and keep complete certification documentation and records in one place.',
         deliverables: [
-          'Chemical residue soil and foliage screening protocol management',
-          '3-year conversion period documentation and transition certification',
-          'Regenerative soil health and biodiversity verification',
+          'Auditor assignment by competence, availability and impartiality checks',
+          'Central store for checklists, findings, evidence and corrective actions',
+          'Audit trail of who did what, and when',
         ],
-        pricingModel: 'Tiered assessment based on acreage and cluster size',
+        pricingModel: 'Included in the T-Cert subscription',
       },
       {
-        title: 'Food Safety Management Systems (FSMS & ISO 22000)',
-        description: 'Complete auditing for packhouses, cold-chain transport providers, and processing facilities handling high-care fresh produce.',
+        title: 'Certificate Generation & Client Status Tracking',
+        description: 'Generate certificates from approved decisions and let clients see their certification status.',
         deliverables: [
-          'HACCP hazard analysis and critical control point verification',
-          'Traceability and product recall system stress testing',
-          'Full ISO 22000 / FSSC 22000 certification issuance',
+          'Certificate generation from the certification body’s own templates',
+          'Client certification status tracking and expiry alerts',
+          'Certification status data for Farm Data Pod traceability and verified supplier badges on Tradecare Market',
         ],
-        pricingModel: 'Standard enterprise audit fee per facility',
+        pricingModel: 'Included in the T-Cert subscription',
       },
     ],
     benefits: [
       {
-        stakeholder: 'Certified Smallholders',
-        impact: 'Escape volatile informal market dumping prices and access formal supermarket supply contracts.',
-        metric: 'Access to Tier-1 Offtake',
+        stakeholder: 'Certification Bodies',
+        impact: 'Run audits, auditors, records and certificates from one system instead of spreadsheets and email.',
+        metric: 'One System for the Audit Cycle',
       },
       {
-        stakeholder: 'Commercial Agribusinesses',
-        impact: 'Pass international audits on the first inspection without rushed paperwork fabrication.',
-        metric: 'Zero Paper Reconstruction',
+        stakeholder: 'Auditors',
+        impact: 'Receive clear assignments and work from farm records that arrive ready from Farm Data Pod.',
+        metric: 'Less Paper Reconstruction',
       },
       {
-        stakeholder: 'Supermarkets & Importers',
-        impact: 'Mitigate food safety, brand reputation, and regulatory liability with accredited third-party certificates.',
-        metric: 'International Recognition',
+        stakeholder: 'Certified Producers & Exporters',
+        impact: 'See their certification status and upcoming audits at any time.',
+        metric: 'Status Always Visible',
       },
     ],
     targetAudience: [
       {
-        persona: 'Commercial Farms & Packhouses',
-        description: 'Medium to large-scale horticulture, avocado, macadamia, and flower growers requiring annual audit renewal.',
-        keyNeed: 'Fast, professional, internationally accredited certification without exorbitant expatriate auditor travel fees.',
-        solutionProvided: 'Local accredited auditors issuing globally recognized certificates.',
+        persona: 'Certification Bodies',
+        description: 'Organisations that audit and certify farms, packhouses and processors against GLOBALG.A.P., organic, food safety and other standards.',
+        keyNeed: 'Managing audit programmes, auditors and certificates without scattered spreadsheets and files.',
+        solutionProvided: 'T-Cert certification management software, sold as SaaS.',
       },
       {
-        persona: 'Smallholder Farmer Groups & Cooperatives',
-        description: 'Organized producer societies seeking to enter export markets under Group Certification schemes.',
-        keyNeed: 'Overcoming the crippling paperwork burden and high costs of individual farm certification.',
-        solutionProvided: 'Group certification backed by Farm Data pod digital Internal Control Systems.',
+        persona: 'Auditors',
+        description: 'Lead auditors and inspectors working for certification bodies.',
+        keyNeed: 'Clear assignments, complete client records and less admin per audit.',
+        solutionProvided: 'Auditor access to assignments, checklists and client documentation in T-Cert.',
       },
       {
-        persona: 'Agri-Processors & Food Brands',
-        description: 'Processors requiring ISO 22000, HACCP, or Organic certification for value-added consumer retail packs.',
-        keyNeed: 'End-to-end processing and cold-chain food safety compliance.',
-        solutionProvided: 'Comprehensive FSMS certification and annual surveillance.',
+        persona: 'Certified Producers & Exporters',
+        description: 'Farms, cooperatives and exporters certified by a certification body that uses T-Cert.',
+        keyNeed: 'Knowing their certification status and what is needed for the next audit.',
+        solutionProvided: 'Client view of certification status and audit dates.',
       },
     ],
     howItIntegrates: [
       {
         targetDivisionId: 'farmdatapod',
-        targetDivisionName: 'Farm Data pod (Digitise)',
+        targetDivisionName: 'Farm Data Pod (Digitise)',
         direction: 'receives_from',
-        description: 'Auditors evaluate continuous digital field records from Farm Data pod as the primary audit trail, rejecting retrofitted paper.',
-      },
-      {
-        targetDivisionId: 'zaosafi',
-        targetDivisionName: 'Zao Safi Hub (Produce)',
-        direction: 'receives_from',
-        description: 'Resident agronomist coaching records and spray logs provide the verifiable proof that practices meet standard.',
+        description: 'Farm Data Pod sends farm records, activity logs and pre-audit documentation to T-Cert, and receives certification status, audit findings and compliance requirements back.',
       },
       {
         targetDivisionId: 'academy',
-        targetDivisionName: 'TradeCare Academy (Train)',
+        targetDivisionName: 'Tradecare Academy (Train)',
         direction: 'receives_from',
-        description: 'Training completion transcripts verify farmer competence as required by certification general regulations.',
+        description: 'Training completion status and credentials from Tradecare Academy can be checked by auditors as evidence of competence.',
+      },
+      {
+        targetDivisionId: 'zaosafi',
+        targetDivisionName: 'Zao Safi (Produce)',
+        direction: 'receives_from',
+        description: 'Extension visit records from Zao Safi reach T-Cert through Farm Data Pod, so the farmers Zao Safi supports arrive at audits prepared.',
       },
       {
         targetDivisionId: 'market',
-        targetDivisionName: 'TradeCare Market (Connect)',
+        targetDivisionName: 'Tradecare Market (Connect)',
         direction: 'passes_to',
-        description: 'Issues the official TCert credential that unlocks produce listing with premium pricing on TradeCare Market.',
+        description: 'Certification status recorded in T-Cert powers verified supplier badges on Tradecare Market.',
       },
     ],
     uniqueCta: {
-      primaryLabel: 'Apply for TCert Certification',
-      secondaryLabel: 'Request Audit Quotation',
-      formCategory: 'TCert Audits',
+      primaryLabel: 'Request a T-Cert Demo',
+      secondaryLabel: 'Talk to the T-Cert Team',
+      formCategory: 'T-Cert Software',
     },
     metrics: [
-      { value: '300+', label: 'Paying Assurance Clients', source: 'Active operations since 2017' },
-      { value: 'Accredited', label: 'Certification Standards', source: 'GLOBALG.A.P. & ISO-aligned independent body' },
-      { value: 'FLOCERT Model', label: 'Governance Separation', source: 'Structural independence from trading operations' },
+      { value: 'SaaS', label: 'Certification Management Software', source: 'Built and owned by Tradecare' },
+      { value: 'React Cert Africa', label: 'Certification Body Using T-Cert', source: 'Partner certification body' },
+      { value: '5 Modules', label: 'Scheduling · Assignment · Records · Certificates · Status', source: 'T-Cert core functions' },
     ],
     faq: [
       {
-        q: 'How does TCert maintain audit independence within the TradeCare ecosystem?',
-        a: 'TCert operates as an independent certification body structurally separated from hub and trading operations based on the international FLOCERT model. Its certification decisions are governed by an independent technical committee with zero financial interest in crop sales.',
+        q: 'Is T-Cert a certification body?',
+        a: 'No. T-Cert is certification management software built and owned by Tradecare and sold to certification bodies. Certification decisions and certificates are the responsibility of the certification body that uses T-Cert. React Cert Africa is one certification body that uses it.',
       },
       {
-        q: 'What international standards does TCert certify?',
-        a: 'Standards in scope include GLOBALG.A.P. (IFA, Smart, GFS), East African Organic Standards, ISO 22000 / Food Safety Management Systems, Social Compliance, and planned Rainforest Alliance credentials. It operates under accredited independent assurance frameworks.',
+        q: 'What does T-Cert do?',
+        a: 'T-Cert handles audit scheduling and workflows, auditor assignment, certification documentation and records, certificate generation, and client certification status tracking.',
       },
     ],
   },
@@ -618,16 +632,16 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     id: 'market',
     stepNumber: 5,
     verb: 'CONNECT',
-    name: 'TradeCare Market',
+    name: 'Tradecare Market',
     subtitle: 'Integrated Value Chain · From Kenyan Smallholder Farms to Global Markets',
     tagline: 'Connecting smallholder growers directly to verified agronomy, traceability, certification, and premium buyers.',
     heroHeadline: 'Direct Premium Offtake Connecting Certified Harvests to Tier-1 Buyers',
-    heroSubheadline: 'A certificate is not a sale. Someone still has to aggregate, process, chill, and transport the crop. TradeCare Market connects certified Zao Safi produce directly to contracted domestic supermarkets and global exporters.',
+    heroSubheadline: 'A certificate is not a sale. Someone still has to aggregate, process, chill, and transport the crop. Tradecare Market connects certified Zao Safi produce directly to contracted domestic supermarkets and global exporters.',
     brandColor: '#DD5C36', // Cherry Grove
     accentBg: '#FDE8E2',
     textColor: '#8C2B0E',
     badgeText: 'Stage 05 · Commercial Trade Engine',
-    overview: 'A farm that can fill a domestic supermarket order cannot fill an export sea container alone; capacity decides the market. Furthermore, smallholders who rely on a single buyer face complete economic ruin if that buyer cancels an order. TradeCare Market matches verified producer capacity with registered domestic retailers (Carrefour Kenya, QuickMart) and international buyers, backing every trade with contracted cold-chain logistics.',
+    overview: 'A farm that can fill a domestic supermarket order cannot fill an export sea container alone; capacity decides the market. Furthermore, smallholders who rely on a single buyer face complete economic ruin if that buyer cancels an order. Tradecare Market matches verified producer capacity with registered domestic retailers (Carrefour Kenya, QuickMart) and international buyers, backing every trade with contracted cold-chain logistics.',
     services: [
       {
         title: 'Registered Buyer Marketplace & Demand Matching',
@@ -635,19 +649,19 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
         deliverables: [
           'Pre-season volume forward contracting with agreed quality price premiums',
           'Algorithmic capacity matching ensuring farmers supply multiple market tiers',
-          'Only produce from the verified Zao Safi & TCert platform is listed',
+          'Only certified farms with Farm Data Pod traceability are listed',
         ],
         pricingModel: '2.5% trade facilitation fee on addressable GMV',
       },
       {
-        title: 'Mazao Safi Consumer Quality Mark',
-        description: 'Our proprietary consumer-facing brand signaling residue-tested, ethical, and fully traceable fresh produce on Kenyan supermarket shelves.',
+        title: 'Zao Safi Produce',
+        description: 'Zao Safi, a wing under Tradecare Market, buys produce from the farmers it supports and sells it under the Zao Safi name, traceable to the farmer.',
         deliverables: [
           'QR-code consumer traceability linking retail packs back to the Kinale hub',
           'Shelf-life extension via cold-chain discipline and sanitized handling',
           'Premium shelf positioning in top retail stores across Nairobi',
         ],
-        pricingModel: 'Included in TradeCare Market trade arrangement',
+        pricingModel: 'Included in Tradecare Market trade arrangement',
       },
       {
         title: 'Contracted Cold-Chain Haulage & Packhouse Access',
@@ -682,7 +696,7 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
         persona: 'Supermarket Chains & Retailers',
         description: 'Modern grocery retailers in East Africa (e.g. Carrefour, QuickMart) demanding consistent quality and food safety compliance.',
         keyNeed: 'Direct, ethical produce sourcing without dealing with fragmented brokers or uncertified smallholders.',
-        solutionProvided: 'Consolidated Mazao Safi shipments with guaranteed cold-chain integrity and TCert verification.',
+        solutionProvided: 'Consolidated Zao Safi produce with cold-chain handling, traceable to the farmer.',
       },
       {
         persona: 'Fresh Produce Exporters & Importers',
@@ -700,25 +714,25 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     howItIntegrates: [
       {
         targetDivisionId: 'tcert',
-        targetDivisionName: 'TCert (Assure)',
+        targetDivisionName: 'T-Cert (Assure)',
         direction: 'receives_from',
-        description: 'Only produce with active, verified TCert credentials is permitted to list on TradeCare Market.',
+        description: 'Certification status recorded in T-Cert powers verified supplier badges, so buyers can see which suppliers are certified.',
       },
       {
         targetDivisionId: 'zaosafi',
-        targetDivisionName: 'Zao Safi Hub (Produce)',
+        targetDivisionName: 'Zao Safi (Produce)',
         direction: 'receives_from',
         description: 'Coordinates harvest schedules with resident agronomists to ensure cold-chain trucks arrive immediately upon picking.',
       },
       {
         targetDivisionId: 'farmdatapod',
-        targetDivisionName: 'Farm Data pod (Digitise)',
+        targetDivisionName: 'Farm Data Pod (Digitise)',
         direction: 'receives_from',
-        description: 'Supplies lot-level traceability and QR codes affixed to Mazao Safi retail packaging.',
+        description: 'Supplies lot-level traceability data and QR codes for Zao Safi retail packaging.',
       },
       {
         targetDivisionId: 'academy',
-        targetDivisionName: 'TradeCare Academy (Train)',
+        targetDivisionName: 'Tradecare Academy (Train)',
         direction: 'passes_to',
         description: 'Closes the ecosystem loop: feeds buyer pricing signals and quality rejections back into Academy curriculum to adjust next season’s targets.',
       },
@@ -735,12 +749,12 @@ export const DIVISIONS_DETAILED: Record<string, DivisionDetailed> = {
     ],
     faq: [
       {
-        q: 'How does TradeCare Market prevent single-buyer risk for farmers?',
-        a: 'Traditional outgrower schemes link a farmer to exactly one buyer; if that buyer cancels, the crop rots. TradeCare Market algorithmically matches each farm cluster’s capacity to multiple market tiers simultaneously: tier-1 supermarkets (Carrefour, QuickMart), regional processors, and export contracts.',
+        q: 'How does Tradecare Market prevent single-buyer risk for farmers?',
+        a: 'Traditional outgrower schemes link a farmer to exactly one buyer; if that buyer cancels, the crop rots. Tradecare Market algorithmically matches each farm cluster’s capacity to multiple market tiers simultaneously: tier-1 supermarkets (Carrefour, QuickMart), regional processors, and export contracts.',
       },
       {
-        q: 'What is the Mazao Safi mark?',
-        a: 'Mazao Safi (Clean Produce in Kiswahili) is TradeCare’s registered consumer trust brand. It assures shoppers that the produce was grown under resident agronomist supervision, passed pesticide residue testing, was verified by TCert, and directly rewarded the farmer who grew it.',
+        q: 'What is Zao Safi?',
+        a: 'Zao Safi is a wing under Tradecare Market. It gives the farmers it works with hub-based field support, buys their produce and sells it under the Zao Safi name. Every lot stays traceable to the farmer who grew it.',
       },
     ],
   },
@@ -790,7 +804,7 @@ export const DIVISIONS: Division[] = [
     id: 'train',
     stepNumber: 1,
     verb: 'TRAIN',
-    name: 'TradeCare Academy',
+    name: 'Tradecare Academy',
     tagline: 'We build the people who can meet the standard.',
     shortDesc: 'Building human capacity before crop cycles begin. Practical, graduate-led training that aligns farmer practices with rigorous international buyer audits.',
     brandColor: '#012A4A', // Deep Azure (Train Palette)
@@ -808,7 +822,7 @@ export const DIVISIONS: Division[] = [
       'The audit bar keeps rising: Retailer audits and EU pesticide residue rules keep tightening. Digital advice alone moves yield by only 4% without hands-on field coaching.',
     ],
     solution: {
-      headline: 'TradeCare Academy',
+      headline: 'Tradecare Academy',
       subheadline: 'Practical, accredited agronomy education priced on results, not attendance.',
       statusBadge: 'IN TESTING',
       keyMetric: {
@@ -831,17 +845,17 @@ export const DIVISIONS: Division[] = [
         },
       ],
     },
-    synergyInput: 'Receives real-time buyer standards and residue rule updates from FarmDataPod and TradeCare Market.',
-    synergyOutput: 'Graduates and farmers equipped to implement disciplined field practices under Zao Safi Hubs.',
+    synergyInput: 'Receives real-time buyer standards and residue rule updates from Farm Data Pod and Tradecare Market.',
+    synergyOutput: 'Graduates and farmers equipped to implement disciplined field practices under Zao Safi hubs.',
     partners: ['Wageningen University', 'Meru University of Science & Technology', 'Kilimo Trust'],
   },
   {
     id: 'produce',
     stepNumber: 2,
     verb: 'PRODUCE',
-    name: 'Zao Safi Hub',
+    name: 'Zao Safi',
     tagline: 'We grow the crop to it, farm by farm.',
-    shortDesc: 'Getting crops grown to international buyer specifications through in-house resident graduate agronomists and the proven RASTA methodology.',
+    shortDesc: 'Hub-based field support from resident agronomists using the RASTA method. Zao Safi buys the produce from the farmers it works with and sells it under the Zao Safi name, traceable to the farmer.',
     brandColor: '#076333', // La Salle Green (Produce Palette)
     accentBg: '#FFFCE1',
     textColor: '#1B2E1F',
@@ -857,8 +871,8 @@ export const DIVISIONS: Division[] = [
       'Farmers are not alike: Blanket advice fits nobody. Support must be tiered based on farmer capacity, farm typology, and soil chemistry.',
     ],
     solution: {
-      headline: 'Zao Safi Hub',
-      subheadline: 'In-house resident graduate agronomists at 1:50 intensive, 1:100 extensive ratios.',
+      headline: 'Zao Safi',
+      subheadline: 'Resident agronomists in hubs at 1:50 intensive and 1:100 extensive ratios, with produce bought and sold under the Zao Safi name.',
       statusBadge: 'IN TESTING',
       keyMetric: {
         value: '3× Productivity',
@@ -876,7 +890,7 @@ export const DIVISIONS: Division[] = [
         },
         {
           title: 'Cross-Subsidy Economics',
-          desc: 'Hubs recover their operational costs via integrated assurance and trade facilitation rather than relying on farmer fees.',
+          desc: 'Hubs recover their operational costs through produce sales and trade facilitation rather than relying on farmer fees.',
         },
       ],
     },
@@ -888,15 +902,15 @@ export const DIVISIONS: Division[] = [
       { letter: 'T', name: 'Train', desc: 'Deliver micro-coaching targeted precisely to close that identified gap.' },
       { letter: 'A', name: 'Act', desc: 'Farmer executes with agronomist coaching; each cycle sets a higher target.' },
     ],
-    synergyInput: 'Translates knowledge from TradeCare Academy into daily physical field practice.',
-    synergyOutput: 'Generates uncompromised, tamper-proof field records that feed directly into FarmDataPod.',
+    synergyInput: 'Translates knowledge from Tradecare Academy into daily physical field practice.',
+    synergyOutput: 'Generates uncompromised, tamper-proof field records that feed directly into Farm Data Pod.',
     partners: ['Lari Horticulture Cooperative', 'Kinale Farmers Group', 'Jungle Nuts'],
   },
   {
     id: 'digitise',
     stepNumber: 3,
     verb: 'DIGITISE',
-    name: 'FarmDataPod',
+    name: 'Farm Data Pod',
     tagline: 'We record it — and read the market back.',
     shortDesc: 'A bi-directional digital data backbone carrying verified farm evidence outward to auditors, and premium market demand inward to farmers.',
     brandColor: '#4C7338', // Turf Green (Digital Solutions Palette)
@@ -914,7 +928,7 @@ export const DIVISIONS: Division[] = [
       'The value chain is heavily fragmented: Buyers, agrodealers, aggregators, and processors each hoard separate data silos. Nobody sees the whole chain.',
     ],
     solution: {
-      headline: 'FarmDataPod Platform',
+      headline: 'Farm Data Pod Platform',
       subheadline: 'Two-way digital control tower linking farm plot telemetry with international buyers.',
       statusBadge: 'IN TESTING',
       keyMetric: {
@@ -937,64 +951,64 @@ export const DIVISIONS: Division[] = [
         },
       ],
     },
-    synergyInput: 'Ingests every RASTA field entry recorded live during Zao Safi Hub farm visits.',
-    synergyOutput: 'Supplies TCert with zero-reconstruction audit trails and TradeCare Market with verifiable supply data.',
+    synergyInput: 'Ingests every RASTA field entry recorded live during Zao Safi farm visits.',
+    synergyOutput: 'Supplies T-Cert with farm records and pre-audit documentation, and Tradecare Market with traceability data.',
     partners: ['EUDR Compliance Taskforce', 'Kenya National Agritech Registry', 'GS1 Standards'],
   },
   {
     id: 'assure',
     stepNumber: 4,
     verb: 'ASSURE',
-    name: 'TCert',
-    tagline: 'We certify it, independently.',
-    shortDesc: 'Independent, accredited certification authority issuing verified credentials (TCert) based on real-time FarmDataPod evidence rather than reconstructed paper.',
-    brandColor: '#407E8C', // Teal (Official TCert Palette)
+    name: 'T-Cert',
+    tagline: 'Manage certification and audits in one system.',
+    shortDesc: 'Certification management software (SaaS) built by Tradecare and sold to certification bodies: audit scheduling, auditor assignment, records, certificate generation and client status tracking.',
+    brandColor: '#407E8C', // Teal (Official T-Cert Palette)
     accentBg: '#E8F2F3',
     textColor: '#083A4F', // Navy
     problem: {
-      stat: 'Self-Declared',
-      label: 'Produce rejected by formal markets',
-      detail: 'A farmer’s own word opens no formal export market. Buyers, retailers, and international regulators require accredited third-party certification.',
-      summary: 'Without accredited certification, high-quality organic produce is forced into the informal market at distress prices.',
+      stat: 'Paper & Spreadsheets',
+      label: 'How most audit programmes are still run',
+      detail: 'Certification bodies juggle audit calendars, auditor availability, checklists, findings and certificates across spreadsheets, email and paper files.',
+      summary: 'Scattered records slow audits down and make it hard for clients to know where their certification stands.',
     },
     drivers: [
-      'Traditional certification was built for large estates: Cost, paperwork, and audit overhead assume a 500-acre single farm. A smallholder cannot bear this alone.',
-      'Evidence is reconstructed after the fact: In standard audits, records are fabricated or retrofitted weeks before the inspector arrives—which modern audits reject.',
-      'Requirements multiply relentlessly: Food safety, pesticide MRLs, social compliance, child labor prohibitions, and environmental rules each demand distinct proof.',
+      'Audit programmes are growing: More producers and exporters need certification as buyers and EU rules tighten.',
+      'Evidence is rebuilt before every audit: Without connected farm records, documentation is pulled together by hand weeks before the auditor arrives.',
+      'Requirements multiply: Food safety, residue limits, social and environmental rules each add records to manage.',
     ],
     solution: {
-      headline: 'TCert Certification Body',
-      subheadline: 'Structurally independent certification body operating on the international FLOCERT model.',
-      statusBadge: 'LIVE TODAY',
+      headline: 'T-Cert',
+      subheadline: 'Certification management software for certification bodies, auditors and their clients.',
+      statusBadge: 'IN DEVELOPMENT',
       keyMetric: {
-        value: '300+',
-        label: 'Paying assurance clients',
-        citation: 'Operating independent international compliance audits since 2017.',
+        value: 'SaaS',
+        label: 'Sold to certification bodies',
+        citation: 'React Cert Africa is one certification body that uses T-Cert.',
       },
       pillars: [
         {
-          title: 'Independent by Design',
-          desc: 'Operating since 2017, TCert maintains complete governance separation from hub operations on the FLOCERT model.',
+          title: 'Audit Scheduling & Workflows',
+          desc: 'Plan audits and follow each step from application to certification decision.',
         },
         {
-          title: 'Zero Paper Reconstruction',
-          desc: 'Unbroken RASTA records held continuously in FarmDataPod constitute the real-time audit trail itself.',
+          title: 'Auditor Assignment & Records',
+          desc: 'Assign auditors and keep documentation, findings and records in one place.',
         },
         {
-          title: 'Smallholder Group Certification',
-          desc: 'Aggregates smallholders under verified Internal Control Systems (ICS) to slash per-farmer audit costs by over 75%.',
+          title: 'Certificates & Client Status',
+          desc: 'Generate certificates and let clients track their certification status.',
         },
       ],
     },
-    synergyInput: 'Validates raw production data and farm geolocations stream from FarmDataPod.',
-    synergyOutput: 'Issues certified TCert credentials enabling produce to be listed with premium pricing on TradeCare Market.',
-    partners: ['Independent Assurance', 'GLOBALG.A.P.', 'ISO 22000', 'Organic FSMS'],
+    synergyInput: 'Receives farm records, activity logs and pre-audit documentation from Farm Data Pod.',
+    synergyOutput: 'Certification status feeds Farm Data Pod traceability and verified supplier badges on Tradecare Market.',
+    partners: ['React Cert Africa'],
   },
   {
     id: 'connect',
     stepNumber: 5,
     verb: 'CONNECT',
-    name: 'TradeCare Market',
+    name: 'Tradecare Market',
     tagline: 'We sell it to buyers who pay more.',
     shortDesc: 'Matching certified Zao Safi produce directly to contracted domestic, regional, and export buyers, supported by contracted cold-chain logistics.',
     brandColor: '#DD5C36', // Cherry Grove (Connect Palette)
@@ -1012,7 +1026,7 @@ export const DIVISIONS: Division[] = [
       'Processing and cold logistics are missing: Farmers who cannot chill or grade produce must dump it raw at the nearest local market for pennies.',
     ],
     solution: {
-      headline: 'TradeCare Market',
+      headline: 'Tradecare Market',
       subheadline: 'Only produce from the Zao Safi platform is listed — 100% certified and traceable to the plot.',
       statusBadge: 'IN DEVELOPMENT',
       keyMetric: {
@@ -1035,8 +1049,8 @@ export const DIVISIONS: Division[] = [
         },
       ],
     },
-    synergyInput: 'Draws exclusively from certified produce pools authenticated by TCert.',
-    synergyOutput: 'Feeds live buyer price benchmarks and quality specs back to TradeCare Academy and Zao Safi Hubs to complete the ecosystem loop.',
+    synergyInput: 'Lists certified suppliers; verified supplier badges are powered by certification status in T-Cert and traceability from Farm Data Pod.',
+    synergyOutput: 'Feeds live buyer price benchmarks and quality specs back to Tradecare Academy and Zao Safi to complete the ecosystem loop.',
     partners: ['Carrefour Kenya', 'QuickMart Supermarkets', 'Jungle Nuts', 'Contracted Cold-Chain Hauliers'],
   },
 ];
@@ -1045,18 +1059,18 @@ export const FOUNDER_DATA = {
   name: 'Joyce Wambui Gema',
   role: 'Founder & CEO',
   foundedYear: 2014,
-  companyName: 'TradeCare Africa Limited',
+  companyName: 'Tradecare Africa Limited',
   award: 'Agricultural Consultancy Award 2023',
-  quote: 'Farmers must keep ownership of their land and their crop. Our duty is not to hand out charity, but to assemble the whole chain around them—so their hard work produces market-ready crops, verified proof, independent certification, and direct sales to buyers who pay what their produce is truly worth.',
+  quote: 'Farmers must keep ownership of their land and their crop. Our duty is not to hand out charity, but to assemble the whole chain around them—so their hard work produces market-ready crops, verified proof, a path to certification, and direct sales to buyers who pay what their produce is truly worth.',
   biography: [
-    'Joyce Wambui Gema is a respected pioneer in African agricultural value-chain transformation. Over more than a decade of leadership at TradeCare Africa, she recognized that Kenya’s 8 million farmers were being failed by piecemeal interventions—isolated training seminars that stopped at the farm gate, technology apps that recorded data with no market attached, and certification schemes designed solely for colonial-era mega estates.',
-    'Her breakthrough insight was structural: one company had to assemble and operate all five stages of the supply chain under a single control tower. Under her guidance, TradeCare Africa has grown from a specialized consultancy into an integrated Service Ecosystem comprising TradeCare Academy, Zao Safi Hubs, FarmDataPod, TCert, and TradeCare Market.',
-    'In 2023, Joyce was honored with the Agricultural Consultancy Award in recognition of TradeCare’s transformational work lifting thousands of farming households in Embu, Kiambu, and across East Africa sustainably above the poverty line.',
+    'Joyce Wambui Gema is a respected pioneer in African agricultural value-chain transformation. Over more than a decade of leadership at Tradecare Africa, she recognized that Kenya’s 8 million farmers were being failed by piecemeal interventions—isolated training seminars that stopped at the farm gate, technology apps that recorded data with no market attached, and certification schemes designed solely for colonial-era mega estates.',
+    'Her breakthrough insight was structural: one company had to assemble and operate all five stages of the supply chain under a single control tower. Under her guidance, Tradecare Africa has grown from a specialized consultancy into an integrated Service Ecosystem comprising Tradecare Academy, Zao Safi hubs, Farm Data Pod, T-Cert, and Tradecare Market.',
+    'In 2023, Joyce was honored with the Agricultural Consultancy Award in recognition of Tradecare’s transformational work lifting thousands of farming households in Embu, Kiambu, and across East Africa sustainably above the poverty line.',
   ],
   keyAchievements: [
     'Spearheaded the 10-year Embu organic macadamia initiative with Jungle Nuts, documented by IDH / NewForesight (2019).',
-    'Established TCert in 2017 as an independent accredited certification body.',
-    'Architected the RASTA field agronomy methodology and FarmDataPod digital compliance spine.',
+    'Built T-Cert, Tradecare’s certification management software for certification bodies.',
+    'Architected the RASTA field agronomy methodology and Farm Data Pod digital compliance spine.',
     'Negotiated supply agreements with leading national retailers including Carrefour and QuickMart.',
   ],
 };
@@ -1077,8 +1091,8 @@ export const CASE_STUDIES = [
       { value: 'US$11.74', label: 'Farm-level value per $1 invested' },
     ],
     lessonsLearned: [
-      'The cluster is the functional unit: Aggregation works best at 30–170 farmers. Today’s Zao Safi Hub is its institutional successor.',
-      'Digital transparency builds trust: Unassailable records became the FarmDataPod and TCert compliance spine.',
+      'The cluster is the functional unit: Aggregation works best at 30–170 farmers. Today’s Zao Safi hubs are its successors.',
+      'Digital transparency builds trust: Reliable records are now carried by Farm Data Pod.',
       'Incentives must reward actual field practice: Premium prices must be directly tied to verifiable harvest quality.',
     ],
   },
@@ -1088,8 +1102,8 @@ export const CASE_STUDIES = [
     partner: 'Lari Horticulture Cooperative Society',
     period: 'Active Operations (Running Now)',
     status: 'Live Deployment',
-    auditor: 'TradeCare Producer Registration Records (August 2026)',
-    summary: 'Deploying the full TradeCare suite for high-value cool-climate vegetables, snow peas, and brassicas in Kiambu County.',
+    auditor: 'Tradecare Producer Registration Records (August 2026)',
+    summary: 'Deploying the full Tradecare suite for high-value cool-climate vegetables, snow peas, and brassicas in Kiambu County.',
     metrics: [
       { value: '275', label: 'Producers registered (100% of coop)' },
       { value: '144', label: 'Farmers actively running RASTA' },
@@ -1109,7 +1123,7 @@ export const COMPETITOR_COMPARISON = {
   stages: ['Train', 'Produce', 'Digitise', 'Assure', 'Connect'],
   entities: [
     {
-      name: 'TradeCare Africa',
+      name: 'Tradecare Africa',
       type: 'Integrated Ecosystem',
       stages: [true, true, true, true, true],
       highlight: true,
@@ -1153,17 +1167,17 @@ export const COMPETITOR_COMPARISON = {
     {
       division: 'PRODUCE',
       title: 'The Cross-Subsidy Structure',
-      desc: 'Zao Safi Hubs recover only part of their cost from extension fees; assurance and market fees carry the rest. Single-service competitors cannot build them commercially.',
+      desc: 'Zao Safi hubs recover only part of their cost from extension fees; assurance and market fees carry the rest. Single-service competitors cannot build them commercially.',
     },
     {
       division: 'ASSURE',
-      title: 'Independent Certification Authority',
-      desc: 'TCert operating since 2017 as an independent accredited certification body. An agritech startup cannot legally issue a certificate at any valuation.',
+      title: 'Certification Management Software',
+      desc: 'T-Cert, Tradecare’s own certification management software, is used by certification bodies such as React Cert Africa to run audits and certificates.',
     },
     {
       division: 'CONNECT',
       title: 'Tier-1 Buyers Already Under Contract',
-      desc: 'Named retail buyers (Carrefour, QuickMart), signed refrigerated logistics agreements, and the recognized Mazao Safi consumer trust mark.',
+      desc: 'Named retail buyers (Carrefour, QuickMart), signed refrigerated logistics agreements, and the Zao Safi produce name.',
     },
   ],
 };
@@ -1177,7 +1191,7 @@ export const MARKET_DATA = {
   sam: {
     value: 'US$105M/yr',
     label: 'Serviceable Addressable Market',
-    subtext: 'Kenyan farmers within reach of a hub, plus the supply bases behind our assurance clients',
+    subtext: 'Kenyan farmers within reach of a hub, plus the supply bases behind our certification and trade clients',
   },
   som: {
     value: 'US$14.5M/yr',
@@ -1187,7 +1201,7 @@ export const MARKET_DATA = {
   revenueDrivers: [
     { division: 'TRAIN · PRODUCE', stream: 'Farmer Services', formula: 'Farmers by tier × US$55 / 251 / 808 per year' },
     { division: 'DIGITISE', stream: 'Platform Licences', formula: 'Cooperatives and packhouses × US$6,000 per year' },
-    { division: 'ASSURE', stream: 'Certification Fees', formula: 'Certifiable operations × US$2,800 + annual surveillance' },
+    { division: 'ASSURE', stream: 'T-Cert Software Licences', formula: 'Certification bodies × T-Cert subscription [pricing to supply]' },
     { division: 'CONNECT', stream: 'Trade Facilitation', formula: 'Addressable GMV × 2.5% (well below our 10–20% book)' },
   ],
 };
@@ -1220,7 +1234,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     id: 'joyce-gema',
     name: 'Joyce Wambui Gema',
     role: 'Founder & CEO',
-    divisionName: 'TradeCare Africa Limited',
+    divisionName: 'Tradecare Africa Limited',
     verb: 'CEO',
     brandColor: '#DD5C36',
     accentBg: '#FDE8E2',
@@ -1230,7 +1244,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       'MSc Agriculture & Rural Development',
       '15+ Years Pioneer in East African Value Chain Design'
     ],
-    bio: 'Founded TradeCare Africa in 2014 with a resolute conviction: smallholder farmers achieve lasting prosperity only when all five critical supply-chain stages operate under a single, accountable control tower.',
+    bio: 'Founded Tradecare Africa in 2014 with a resolute conviction: smallholder farmers achieve lasting prosperity only when all five critical supply-chain stages operate under a single, accountable control tower.',
     quote: 'Farmers must keep ownership of their land and their crop. Our duty is not charity, but to assemble the whole chain around them so their hard work translates directly into premium market off-take.',
     coreResponsibilities: [
       'Ecosystem strategy, capital allocation, and cross-subsidy architecture across all 5 divisions',
@@ -1242,15 +1256,15 @@ export const TEAM_MEMBERS: TeamMember[] = [
       label: `Proven operating track record since ${FOUNDED_YEAR}`
     },
     image: '/images/team/1.png',
-    imageAlt: 'Joyce Wambui Gema, Founder and CEO of TradeCare Africa',
+    imageAlt: 'Joyce Wambui Gema, Founder and CEO of Tradecare Africa',
     isFounder: true
   },
   {
     id: 'david-mwangi',
     name: 'Dr. David Mwangi',
-    role: 'Service Ecosystem Lead · TradeCare Academy',
+    role: 'Service Ecosystem Lead · Tradecare Academy',
     divisionId: 'train',
-    divisionName: 'TradeCare Academy',
+    divisionName: 'Tradecare Academy',
     verb: 'TRAIN',
     brandColor: '#012A4A',
     accentBg: '#E3EEF7',
@@ -1272,14 +1286,14 @@ export const TEAM_MEMBERS: TeamMember[] = [
       label: 'Farmers and extension cadres trained to date'
     },
     image: '/images/academy_training_field_1793344044305.jpg',
-    imageAlt: 'TradeCare Academy field agronomy training with smallholder farmers'
+    imageAlt: 'Tradecare Academy field agronomy training with smallholder farmers'
   },
   {
     id: 'grace-kinyua',
     name: 'Grace Muthoni Kinyua',
-    role: 'Service Ecosystem Lead · Zao Safi Extension Hub',
+    role: 'Service Ecosystem Lead · Zao Safi',
     divisionId: 'produce',
-    divisionName: 'Zao Safi Extension Hub',
+    divisionName: 'Zao Safi',
     verb: 'PRODUCE',
     brandColor: '#076333',
     accentBg: '#E6F7E8',
@@ -1318,8 +1332,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       'Certified Lead System Architect',
       'EUDR Compliance & Digital Traceability Specialist'
     ],
-    bio: 'Architected the FarmDataPod digital compliance backbone, enabling offline GPS parcel mapping and tamper-proof traceability across thousands of fragmented plots.',
-    quote: 'Data without a market connection is useless overhead. FarmDataPod records what buyers require to pay premium prices.',
+    bio: 'Architected the Farm Data Pod digital compliance backbone, enabling offline GPS parcel mapping and tamper-proof traceability across thousands of fragmented plots.',
+    quote: 'Data without a market connection is useless overhead. Farm Data Pod records what buyers require to pay premium prices.',
     coreResponsibilities: [
       'GPS plot polygon mapping and satellite deforestation screening (EUDR readiness)',
       'Offline digital input tracking, spray records, and harvest batch generation',
@@ -1330,14 +1344,14 @@ export const TEAM_MEMBERS: TeamMember[] = [
       label: 'Smallholder verifiable consent and GPS traceability'
     },
     image: '/images/farm_data_pod_digital_1793344046730.jpg',
-    imageAlt: 'Agronomist recording GPS compliance records on FarmDataPod'
+    imageAlt: 'Agronomist recording GPS compliance records on Farm Data Pod'
   },
   {
     id: 'faith-karanja',
     name: 'Faith Njoki Karanja',
-    role: 'Service Ecosystem Lead · TCert',
+    role: 'Service Ecosystem Lead · T-Cert',
     divisionId: 'assure',
-    divisionName: 'TCert (Assure)',
+    divisionName: 'T-Cert (Assure)',
     verb: 'ASSURE',
     brandColor: '#407E8C',
     accentBg: '#E8F2F3',
@@ -1345,28 +1359,28 @@ export const TEAM_MEMBERS: TeamMember[] = [
     credentials: [
       'Lead Auditor ISO 17065, ISO 22000 & GLOBALG.A.P.',
       'BSc Food Science & Technology',
-      'Independent Conformity Assessment Authority'
+      'Certification Systems & Audit Workflow Specialist'
     ],
-    bio: 'Directs independent conformity assessment and audit operations at TCert, maintaining strict legal and structural separation from extension activities to guarantee audit objectivity.',
-    quote: 'Buyers do not buy a certificate on paper; they buy confidence in an accredited, uncompromised system.',
+    bio: 'Leads T-Cert, Tradecare’s certification management software, working with certification bodies such as React Cert Africa to bring audit scheduling, auditor assignment, records and certificates into one system.',
+    quote: 'Certification bodies need one reliable system for the whole audit cycle, not spreadsheets and email.',
     coreResponsibilities: [
-      'Independent third-party conformity audits for smallholder groups and large packhouses',
-      'Accredited certification under ISO 17065, GLOBALG.A.P. IFA, and Organic standards',
-      'Surveillance audits and unannounced residue testing regimes'
+      'T-Cert rollout and support for certification bodies and their auditors',
+      'Audit scheduling, auditor assignment and certificate workflow configuration',
+      'Integration of T-Cert with Farm Data Pod records and Tradecare Market supplier badges'
     ],
     keyMetric: {
-      value: 'Since 2017',
-      label: 'Independent third-party accreditation and certification operations'
+      value: 'SaaS',
+      label: 'Certification management software for certification bodies'
     },
     image: '/images/tcert_inspection_audit_1793344046749.jpg',
-    imageAlt: 'TCert quality assurance inspector verifying export standards'
+    imageAlt: 'Quality inspector checking produce on a packhouse line during an audit'
   },
   {
     id: 'samuel-kiprono',
     name: 'Samuel Kiprono',
-    role: 'Service Ecosystem Lead · TradeCare Market',
+    role: 'Service Ecosystem Lead · Tradecare Market',
     divisionId: 'connect',
-    divisionName: 'TradeCare Market',
+    divisionName: 'Tradecare Market',
     verb: 'CONNECT',
     brandColor: '#DD5C36',
     accentBg: '#FDE8E2',
@@ -1380,7 +1394,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     quote: 'When the preceding four stages are executed rigorously, market off-take is not a speculation—it is an assured commercial contract.',
     coreResponsibilities: [
       'Direct supplier contracts with Tier-1 supermarkets and European organic buyers',
-      'Management of the Mazao Safi consumer trust mark and premium retail positioning',
+      'Sales of Zao Safi produce and premium retail positioning',
       'Cold-chain logistics coordination from rural farm hubs to central consolidation centers'
     ],
     keyMetric: {
@@ -1388,7 +1402,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       label: 'Average price premium delivered to hub producers over farm-gate brokers'
     },
     image: '/images/market_export_packhouse_1793344064517.jpg',
-    imageAlt: 'TradeCare Market cold-chain export packhouse and logistics facility'
+    imageAlt: 'Tradecare Market cold-chain export packhouse and logistics facility'
   }
 ];
 

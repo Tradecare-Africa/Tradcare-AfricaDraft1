@@ -22,11 +22,11 @@ export const metadata: Metadata = {
     apple: '/images/favicons/apple-touch-icon.png',
   },
   manifest: '/images/favicons/site.webmanifest',
-  title: { default: 'TradeCare Africa - Integrated Agri-Services Ecosystem', template: '%s | TradeCare Africa' },
+  title: { default: 'Tradecare Africa - Integrated Agri-Services Ecosystem', template: '%s | Tradecare Africa' },
   description:
-    'One company. The whole chain. Founded by Joyce Wambui Gema, TradeCare Africa operates a Service Ecosystem of five integrated products: Train (TradeCare Academy), Produce (Zao Safi Hub), Digitise (FarmDataPod), Assure (TCert), and Connect (TradeCare Market).',
+    'One company. The whole chain. Founded by Joyce Wambui Gema, Tradecare Africa operates a Service Ecosystem of five integrated products: Train (Tradecare Academy), Produce (Zao Safi), Digitise (Farm Data Pod), Assure (T-Cert), and Connect (Tradecare Market).',
   openGraph: {
-    title: 'TradeCare Africa - Integrated Agri-Services Ecosystem',
+    title: 'Tradecare Africa - Integrated Agri-Services Ecosystem',
     description: 'One company. The whole chain. One Service Ecosystem, one supply-chain control tower for African agriculture.',
     type: 'website',
   },

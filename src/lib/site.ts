@@ -1,11 +1,11 @@
 import { CASE_STUDIES, DIVISIONS, DIVISIONS_DETAILED } from '@/data/tradecareData';
 
 export const SITE = {
-  name: 'TradeCare Africa',
-  legalName: 'TradeCare Africa Limited',
+  name: 'Tradecare Africa',
+  legalName: 'Tradecare Africa Limited',
   tagline: 'One company. The whole chain.',
   description:
-    'TradeCare Africa is a women-led Kenyan agri-services company trading since 2014. Operating a comprehensive Service Ecosystem under a single supply-chain control tower to connect smallholder farmers with high-value formal markets.',
+    'Tradecare Africa is a women-led Kenyan agri-services company trading since 2014. Operating a comprehensive Service Ecosystem under a single supply-chain control tower to connect smallholder farmers with high-value formal markets.',
   email: 'info@tradecareafrica.com',
   // TODO(confirm): address wording kept as-is; only the map coordinates changed. Please confirm it matches the new pin.
   address: 'Nairobi, Kenya',

@@ -14,7 +14,7 @@ import { ImageCard } from '@/components/ImageCard';
 
 /** Hero image per product, chosen so the picture matches the slide's word (Train → training, Assure → inspection…). */
 const HERO_IMAGES: Record<(typeof ecosystemList)[number]['slug'], { src: string; alt: string }> = {
-  academy: { src: '/images/academy_training_field_1793344044305.jpg', alt: 'TradeCare Academy trainer leading a field training session with smallholder farmers' },
+  academy: { src: '/images/academy_training_field_1793344044305.jpg', alt: 'Tradecare Academy trainer leading a field training session with smallholder farmers' },
   zaosafi: { src: '/images/zao_safi_harvest_1793344045547.jpg', alt: 'Farmer with crates of freshly harvested avocados and vegetables' },
   farmdatapod: { src: '/images/farm_data_pod_digital_1793344046730.jpg', alt: 'Field officer recording farm data on a tablet in an orchard' },
   tcert: { src: '/images/tcert_inspection_audit_1793344046749.jpg', alt: 'Quality inspector checking produce on a packhouse line' },
@@ -26,7 +26,7 @@ const slides: Slide[] = [
     word: 'Ecosystem',
     title: 'One company. The whole chain.',
     text: 'A women-led Kenyan agri-services company trading since 2014. A complete Service Ecosystem operating under a single supply-chain control tower.',
-    cta: 'Partner With TradeCare',
+    cta: 'Partner With Tradecare',
     href: '/contact',
     image: IMG.hero,
     alt: 'Lush terraced highland avocado and horticulture smallholder farms in Kenya at golden sunrise',
@@ -44,7 +44,6 @@ const slides: Slide[] = [
 
 const stats = [
   { end: 245, prefix: '+', suffix: '%', label: 'Net smallholder income by Year 10 (Embu)' },
-  { end: 300, suffix: '+', label: 'Paying assurance clients since 2017' },
   { end: 1800, label: 'Organic macadamia farmers in 14 clusters' },
   { end: 275, label: 'Lari producers registered (100% of coop)' },
 ];
@@ -66,7 +65,7 @@ export default function HomePage() {
                 fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" />
             </div>
             <div className="absolute right-0 bottom-0 aspect-square w-2/5 overflow-hidden rounded-lg border-8 border-white shadow-lg">
-              <Image quality={90} src={IMG.founder} alt="Joyce Wambui Gema, Founder and CEO of TradeCare Africa" fill sizes="(min-width:1024px) 20vw, 40vw" className="object-cover" />
+              <Image quality={90} src={IMG.founder} alt="Joyce Wambui Gema, Founder and CEO of Tradecare Africa" fill sizes="(min-width:1024px) 20vw, 40vw" className="object-cover" />
             </div>
             {/* Company guideline is a PDF document, not a video: opens in a new tab (browser PDF viewer, with download). */}
             <a href={SITE.downloads[0].href} target="_blank" rel="noopener" type="application/pdf"
@@ -83,13 +82,13 @@ export default function HomePage() {
             </div>
           </div>
           <div>
-            <span className="eyebrow">About TradeCare Africa</span>
+            <span className="eyebrow">About Tradecare Africa</span>
             <h2 className="mb-6">One company. <span className="text-primary">The whole chain.</span></h2>
             <div className="prose-site">
               <p>{SITE.description}</p>
               <p>{FOUNDER_DATA.biography[1]}</p>
               <p className="border-l-4 border-primary pl-5 font-medium text-ink italic">
-                “Our Service Ecosystem unites all 5 stages under one roof: TradeCare Academy trains, Zao Safi coaches production, Farm Data Pod digitises records, TCert assures standards, and TradeCare Market connects farmers to high-value buyers.”
+                “Our Service Ecosystem unites all 5 stages under one roof: Tradecare Academy trains, Zao Safi coaches production, Farm Data Pod digitises records, T-Cert assures standards, and Tradecare Market connects farmers to high-value buyers.”
               </p>
             </div>
             <Link href="/about" className="btn-primary">More About Us</Link>
@@ -147,7 +146,7 @@ export default function HomePage() {
       <section className="section">
         <div className="container-site">
           <SectionTitle eyebrow="Proven Impact" title="Empirical results from the field"
-            intro="Independently assessed outcomes and live deployments of the full TradeCare suite across Embu and Kiambu counties." />
+            intro="Independently assessed outcomes and live deployments of the full Tradecare suite across Embu and Kiambu counties." />
           <CardCarousel label="Projects">
             {projectList.map((p) => (
               <ImageCard key={p.id} href={p.href} image={p.image} imageAlt={p.title} kicker={p.status} title={p.title} text={p.summary} cta="View Project" />
@@ -163,7 +162,7 @@ export default function HomePage() {
           <h2 className="max-w-3xl text-[clamp(1.75rem,1.2rem+2.6vw,3rem)] text-white">
             Farmers keep their land and their crop. We assemble the <span className="text-primary">whole chain</span> around them.
           </h2>
-          <Link href="/contact" className="btn-primary shrink-0">Partner With TradeCare</Link>
+          <Link href="/contact" className="btn-primary shrink-0">Partner With Tradecare</Link>
         </div>
       </section>
 
@@ -175,7 +174,7 @@ export default function HomePage() {
               fill sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" />
           </div>
           <div>
-            <span className="eyebrow">Why Choose TradeCare</span>
+            <span className="eyebrow">Why Choose Tradecare</span>
             <h2 className="mb-6">One company runs all 5 stages. Nobody else in Kenya does.</h2>
             <p className="mb-10">{FOUNDER_DATA.biography[0]}</p>
             <ul className="space-y-8">

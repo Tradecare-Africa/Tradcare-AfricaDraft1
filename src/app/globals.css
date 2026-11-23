@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* TradeCare Africa brand palette mapped onto the design-system roles */
+/* Tradecare Africa brand palette mapped onto the design-system roles */
 @theme {
   --font-sans: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
 
