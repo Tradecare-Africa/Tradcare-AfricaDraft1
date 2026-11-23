@@ -48,7 +48,7 @@ export default function FounderPage() {
             <div className="space-y-4">
               {f.biography.map((p) => <p key={p.slice(0, 32)}>{p}</p>)}
             </div>
-            <figure className="mt-8 rounded-2xl border-l-4 border-primary bg-cream p-6">
+            <figure className="mt-8 rounded-2xl border-l-4 border-primary bg-white p-6 shadow-sm">
               <Quote className="mb-3 h-6 w-6 text-primary" aria-hidden="true" />
               <blockquote className="text-lg leading-relaxed text-ink italic">“{f.quote}”</blockquote>
               <figcaption className="mt-3 text-sm font-bold text-primary">— {f.name}</figcaption>

@@ -6,7 +6,7 @@ import { CheckCircle2 } from 'lucide-react';
 import { ecosystemList } from '@/lib/site';
 
 const TOPICS = [...ecosystemList.map((d) => d.detail.uniqueCta.formCategory), 'General Partnership'];
-const field = 'w-full rounded-md border border-line bg-cream min-h-11 px-4 py-3 text-base text-ink sm:text-sm transition focus:border-primary';
+const field = 'w-full rounded-md border border-body-light bg-white min-h-11 px-4 py-3 text-base text-ink sm:text-sm transition focus:border-primary';
 
 // Front-end only: connect `onSubmit` to an API route or form service to receive inquiries.
 export function ContactForm() {
