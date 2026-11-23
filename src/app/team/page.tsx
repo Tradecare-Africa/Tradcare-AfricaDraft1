@@ -5,7 +5,10 @@ import { WIDER_TEAM } from '@/data/companyContent';
 import { PageHeader } from '@/components/PageHeader';
 import { SectionTitle } from '@/components/SectionTitle';
 
-export const metadata: Metadata = { title: 'Team' };
+export const metadata: Metadata = {
+  title: 'Team',
+  description: 'The leadership and people behind Tradecare Africa and its five products.',
+};
 
 export default function TeamPage() {
   return (

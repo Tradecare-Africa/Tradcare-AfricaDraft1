@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 import { Plus_Jakarta_Sans } from 'next/font/google';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
-import { LOCATION, SITE } from '@/lib/site';
+import { LOCATION, SITE, SITE_URL } from '@/lib/site';
+import { Analytics } from '@/components/Analytics';
 import './globals.css';
 
 const jakarta = Plus_Jakarta_Sans({
@@ -22,13 +23,15 @@ export const metadata: Metadata = {
     apple: '/images/favicons/apple-touch-icon.png',
   },
   manifest: '/images/favicons/site.webmanifest',
-  title: { default: 'Tradecare Africa - Integrated Agri-Services Ecosystem', template: '%s | Tradecare Africa' },
+  metadataBase: new URL(SITE_URL),
+  title: { default: 'Tradecare Africa · One company. The whole chain.', template: '%s | Tradecare Africa' },
   description:
-    'One company. The whole chain. Founded by Joyce Wambui Gema, Tradecare Africa operates a Service Ecosystem of five integrated products: Train (Tradecare Academy), Produce (Zao Safi), Digitise (Farm Data Pod), Assure (T-Cert), and Connect (Tradecare Market).',
+    'Tradecare Africa connects farmers, businesses and buyers through five integrated products: Tradecare Academy (train), Zao Safi (produce), Farm Data Pod (digitise), T-Cert (certification management software) and Tradecare Market (connect).',
   openGraph: {
-    title: 'Tradecare Africa - Integrated Agri-Services Ecosystem',
-    description: 'One company. The whole chain. One Service Ecosystem, one supply-chain control tower for African agriculture.',
+    title: 'Tradecare Africa · One company. The whole chain.',
+    description: 'Five connected products for African agricultural value chains, linked by one shared data backbone.',
     type: 'website',
+    siteName: 'Tradecare Africa',
   },
   twitter: { card: 'summary_large_image' },
 };
@@ -44,6 +47,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               '@context': 'https://schema.org',
               '@type': 'Organization',
               name: SITE.legalName,
+              url: SITE_URL,
+              logo: `${SITE_URL}${SITE.logo}`,
               email: SITE.email,
               telephone: SITE.phone,
               foundingDate: '2014',
@@ -60,6 +65,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main>{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );

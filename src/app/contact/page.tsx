@@ -6,7 +6,10 @@ import { PageHeader } from '@/components/PageHeader';
 import { ContactForm } from '@/components/ContactForm';
 import { CONTACT_EXTRA } from '@/data/companyContent';
 
-export const metadata: Metadata = { title: 'Contact' };
+export const metadata: Metadata = {
+  title: 'Contact',
+  description: 'Contact Tradecare Africa in Nairobi: email, phone, office location and an inquiry form for our products and programmes.',
+};
 
 export default function ContactPage() {
   const items = [

@@ -19,7 +19,7 @@ export default function ServiceEcosystemPage() {
             intro="Synchronizing Training, Field Agronomy, Digital Traceability, Certification Management, and Direct Offtake under one control tower." />
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
             {ecosystemList.map((d) => (
-              <ImageCard key={d.slug} product={d.slug} href={d.href} image={d.image} kicker={`0${d.stepNumber} · ${d.verb}`} title={d.name} text={d.shortDesc} cta="Explore" />
+              <ImageCard key={d.slug} product={d.slug} href={d.href} image={d.image} imageAlt={d.imageAlt} kicker={`0${d.stepNumber} · ${d.verb}`} title={d.name} text={d.shortDesc} cta="Explore" />
             ))}
           </div>
         </div>

@@ -91,6 +91,19 @@ export const IMG = {
   gardens: '/images/resources/about-four-1-11.jpg',
 } as const;
 
+/** Alt text for the IMG photos (checked against the images). */
+export const IMG_ALT: Record<keyof typeof IMG, string> = {
+  hero: 'Terraced highland smallholder farms in Kenya at sunrise',
+  founder: 'Joyce Wambui Gema, Founder and CEO of Tradecare Africa',
+  academy: 'Raised vegetable beds in wooden crates at a farm',
+  zaosafi: 'Leafy greens growing in raised sack beds',
+  farmdatapod: 'Farmer holding a phone with a QR code and fresh greens in a vegetable field',
+  tcert: 'Woman and child with a basket of vegetables carrying QR traceability labels',
+  market: 'Baskets of fresh fruit and vegetables at a market stall',
+  macadamia: 'Green macadamia nuts growing on a tree',
+  gardens: 'Raised vegetable beds on wooden crates at a farm',
+};
+
 /** Service Ecosystem product slug ← short product id */
 export const PRODUCT_SLUG = {
   train: 'academy',
@@ -104,7 +117,7 @@ export type ProductSlug = (typeof PRODUCT_SLUG)[keyof typeof PRODUCT_SLUG];
 
 export const ecosystemList = DIVISIONS.map((d) => {
   const slug = PRODUCT_SLUG[d.id];
-  return { ...d, slug, href: `${ECOSYSTEM_PATH}/${slug}`, image: IMG[slug], detail: DIVISIONS_DETAILED[slug] };
+  return { ...d, slug, href: `${ECOSYSTEM_PATH}/${slug}`, image: IMG[slug], imageAlt: IMG_ALT[slug], detail: DIVISIONS_DETAILED[slug] };
 });
 
 /**
@@ -116,11 +129,11 @@ export const PROJECT_IMAGES: Record<string, { src: string; alt: string; toSupply
   'idh-extension-pilot': { src: '/images/academy_training_field_1793344044305.jpg', alt: 'Trainer leading a field session with smallholder farmers (illustrative photo)', toSupply: true },
   'fresh-produce-exporters-association': { src: '/images/market_export_packhouse_1793344064517.jpg', alt: 'Packed produce at a cold-chain packhouse (illustrative photo)', toSupply: true },
   'dutch-embassy-safe-food-systems': { src: '/images/zao_safi_harvest_1793344045547.jpg', alt: 'Farmer with crates of freshly harvested produce (illustrative photo)', toSupply: true },
-  embu: { src: IMG.macadamia, alt: 'Green macadamia nuts growing on a tree' },
-  lari: { src: IMG.gardens, alt: 'Raised vegetable beds on wooden crates at a farm' },
+  embu: { src: IMG.macadamia, alt: IMG_ALT.macadamia },
+  lari: { src: IMG.gardens, alt: IMG_ALT.gardens },
 };
 
-const PROJECT_IMAGE_FALLBACK = { src: IMG.hero, alt: 'Smallholder farms in Kenya (illustrative photo)', toSupply: true };
+const PROJECT_IMAGE_FALLBACK = { src: IMG.hero, alt: `${IMG_ALT.hero} (illustrative photo)`, toSupply: true };
 
 export const projectList = CASE_STUDIES.map((c) => {
   const img = PROJECT_IMAGES[c.id] ?? PROJECT_IMAGE_FALLBACK;
