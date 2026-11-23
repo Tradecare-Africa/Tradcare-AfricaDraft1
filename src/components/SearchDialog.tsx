@@ -49,7 +49,7 @@ export function SearchDialog() {
           <label htmlFor="site-search" className="sr-only">Search pages, products and programmes</label>
           <input ref={inputRef} id="site-search" type="search" value={q} onChange={(e) => setQ(e.target.value)}
             placeholder="Search pages, products and programmes" autoComplete="off"
-            className="min-h-14 flex-1 bg-transparent text-base text-ink outline-none placeholder:text-body-light" />
+            className="min-h-14 flex-1 bg-transparent text-base text-ink outline-none placeholder:text-body-light [&::-webkit-search-cancel-button]:appearance-none" />
           <button type="button" onClick={close} aria-label="Close search" className="flex h-11 w-11 items-center justify-center rounded-md text-body-light transition hover:text-ink">
             <X className="h-5 w-5" aria-hidden="true" />
           </button>
