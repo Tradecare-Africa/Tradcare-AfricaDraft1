@@ -1,8 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Suspense } from 'react';
-import { ArrowRight, Check, ExternalLink, Mail, MapPin, Quote, X } from 'lucide-react';
+import { ArrowRight, Check, ExternalLink, Quote, X } from 'lucide-react';
 import { IMG, PRODUCT_SITES, SITE, ecosystemList, projectList } from '@/lib/site';
 import { productTheme } from '@/lib/productColors';
 import { PRODUCT_ICONS } from '@/lib/productIcons';
@@ -12,7 +11,6 @@ import { CountUp } from '@/components/CountUp';
 import { SectionTitle } from '@/components/SectionTitle';
 import { ImageCard } from '@/components/ImageCard';
 import { PartnersSection } from '@/components/PartnersSection';
-import { ContactForm } from '@/components/ContactForm';
 
 export const metadata: Metadata = {
   title: { absolute: 'Tradecare Africa · One company. The whole chain.' },
@@ -188,13 +186,13 @@ export default function HomePage() {
               );
             })}
             <li>
-              <a href="#talk-to-us" className="flex h-full items-center gap-4 rounded-lg bg-ink-bg p-5 shadow-md transition hover:shadow-xl">
+              <Link href="/contact" className="flex h-full items-center gap-4 rounded-lg bg-ink-bg p-5 shadow-md transition hover:shadow-xl">
                 <span className="min-w-0 flex-1">
                   <span className="block text-lg font-extrabold text-white">Partner on a programme</span>
                   <span className="text-sm font-bold text-link-light">Talk to us</span>
                 </span>
                 <ArrowRight className="h-5 w-5 text-wheat" aria-hidden="true" />
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -297,24 +295,6 @@ export default function HomePage() {
       {/* Partners */}
       <PartnersSection id="home-partners" />
 
-      {/* Talk to us */}
-      <section id="talk-to-us" className="section scroll-mt-32 bg-ink-bg text-link-light">
-        <div className="container-site grid items-start gap-12 lg:grid-cols-2">
-          <div>
-            <span className="mb-3 block text-xs font-bold tracking-[0.05em] text-wheat uppercase">Talk to us</span>
-            <h2 className="mb-6 text-white">Tell us what you are building. We will show you where to start.</h2>
-            <ul className="space-y-4">
-              <li className="flex items-center gap-3"><MapPin className="h-5 w-5 text-wheat" aria-hidden="true" /> {SITE.address}</li>
-              <li>
-                <a href={`mailto:${SITE.email}`} className="inline-flex min-h-11 items-center gap-3 underline-offset-4 hover:text-white hover:underline">
-                  <Mail className="h-5 w-5 text-wheat" aria-hidden="true" /> {SITE.email}
-                </a>
-              </li>
-            </ul>
-          </div>
-          <Suspense><ContactForm /></Suspense>
-        </div>
-      </section>
     </>
   );
 }

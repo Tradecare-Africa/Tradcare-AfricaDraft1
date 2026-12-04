@@ -21,7 +21,6 @@ export const SITE = {
   ],
   downloads: [
     { label: 'Investor Deck (PDF)', href: '/assets/aistudio/TradeCare_Investor_Deck_V14_Presentation2_df68512b.pdf' },
-    { label: 'Brand Colour Palette', href: '/assets/aistudio/Trade_Care_Africa_2579ed64.png' },
   ],
 };
 
