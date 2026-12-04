@@ -6,12 +6,12 @@ import { IMG } from '@/lib/site';
 export function PageHeader({ title, image = IMG.hero, imageLayout = 'cover', crumbs = [] }: {
   title: string;
   image?: string;
-  imageLayout?: 'cover' | 'portrait';
+  imageLayout?: 'cover' | 'portrait' | 'none';
   crumbs?: { label: string; href?: string }[];
 }) {
   return (
     <section className="relative overflow-hidden bg-ink-bg py-16 sm:py-24 lg:py-32">
-      {imageLayout === 'portrait' ? (
+      {imageLayout === 'none' ? null : imageLayout === 'portrait' ? (
         <div className="pointer-events-none absolute inset-y-0 right-0 w-1/2 sm:w-2/5 lg:w-1/3">
           <Image quality={90} src={image} alt="" fill priority sizes="(min-width:1024px) 33vw, 50vw" className="object-contain object-right" />
           <div className="absolute inset-0 bg-gradient-to-r from-ink-bg via-ink-bg/40 to-transparent" />

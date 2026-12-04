@@ -1,20 +1,30 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, Check, X } from 'lucide-react';
+import { ArrowRight, Check, Compass, Target, X } from 'lucide-react';
 import { COMPETITOR_COMPARISON, FOUNDER_DATA, MARKET_DATA } from '@/data/tradecareData';
 import { SITE } from '@/lib/site';
-import { CONSULTING_SERVICES, MISSION, NUTRITION_GARDEN_PHOTOS, RESEARCH_PORTFOLIO, PARTNER_NETWORK, PARTNER_NETWORK_INTRO, TRACK_RECORD, WHY_CHOOSE_US, WHY_CHOOSE_US_INTRO } from '@/data/companyContent';
+import {
+  CORE_VALUES, MISSION, NUTRITION_GARDEN_PHOTOS, PROGRAMME_EXPERIENCE, PROGRAMME_EXPERIENCE_INTRO,
+  RESEARCH_PORTFOLIO, TRACK_RECORD, VISION, WHY_CHOOSE_US, WHY_CHOOSE_US_INTRO,
+} from '@/data/companyContent';
 import { PageHeader } from '@/components/PageHeader';
 import { ServicesSidebar } from '@/components/ServicesSidebar';
 import { SectionTitle } from '@/components/SectionTitle';
+import { PartnersSection } from '@/components/PartnersSection';
 
-export const metadata: Metadata = { title: 'About' };
+export const metadata: Metadata = {
+  title: 'About',
+  description:
+    'About Tradecare Africa: our mission, vision and values, our programme and research track record, and the partners we work with across Kenya and East Africa.',
+};
 
 export default function AboutPage() {
   return (
     <>
-      <PageHeader title="About TradeCare Africa" image="/images/african-agriculture/african-field-worker.jpg" />
+      <PageHeader title="About Tradecare Africa" image="/images/african-agriculture/african-field-worker.jpg" />
+
+      {/* Who we are */}
       <section className="section">
         <div className="container-site grid gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
           <div>
@@ -36,6 +46,123 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Mission & vision */}
+      <section className="section bg-white" aria-labelledby="mission-vision">
+        <div className="container-site">
+          <SectionTitle eyebrow="Mission and Vision" title={<span id="mission-vision">Why we exist, and where we are going.</span>} />
+          <div className="grid gap-6 md:grid-cols-2">
+            <div className="rounded-lg border-l-4 border-primary bg-cream p-8">
+              <Target className="mb-4 h-8 w-8 text-primary" aria-hidden="true" />
+              <h3 className="mb-3 text-xl">Our mission</h3>
+              <p className="text-lg text-ink">{MISSION}</p>
+            </div>
+            <div className="rounded-lg border-l-4 border-secondary bg-cream p-8">
+              <Compass className="mb-4 h-8 w-8 text-secondary" aria-hidden="true" />
+              <h3 className="mb-3 text-xl">Our vision</h3>
+              <p className="text-lg text-ink">{VISION}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Core values */}
+      <section className="section">
+        <div className="container-site">
+          <SectionTitle eyebrow="Core Values" title="What guides our work" />
+          <ol className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+            {CORE_VALUES.map((v, i) => (
+              <li key={v.title} className="rounded-lg bg-white p-6 shadow-md">
+                <span className="text-3xl font-extrabold text-primary">0{i + 1}</span>
+                <h3 className="mt-3 mb-2 text-lg">{v.title}</h3>
+                <p className="mb-2 text-sm font-bold text-ink">{v.short}</p>
+                <p className="text-sm">{v.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* Track record */}
+      <section className="section bg-white">
+        <div className="container-site grid gap-12 lg:grid-cols-2">
+          <div>
+            <span className="eyebrow">Track Record</span>
+            <h2 className="mb-6">{SITE.legalName} in numbers</h2>
+            <div className="grid grid-cols-2 gap-6">
+              {TRACK_RECORD.map((s) => (
+                <div key={s.label} className="rounded-lg bg-cream p-6">
+                  <p className="text-4xl font-extrabold text-primary">{s.value}</p>
+                  <p className="mt-1 text-sm font-bold text-ink">{s.label}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div>
+            <SectionTitle eyebrow="Why Tradecare" title="Why partners work with us" />
+            <ul className="space-y-6">
+              {WHY_CHOOSE_US.map((w) => (
+                <li key={w.title}>
+                  <h3 className="mb-2 text-lg">{w.title}</h3>
+                  <p className="text-sm">{w.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Programme & research experience (formerly "Consulting") */}
+      <section className="section">
+        <div className="container-site">
+          <SectionTitle eyebrow="Programme & Research Experience" title="Our track record in programmes and research" intro={PROGRAMME_EXPERIENCE_INTRO} />
+          <div className="grid gap-8 md:grid-cols-2">
+            {PROGRAMME_EXPERIENCE.map((s) => (
+              <article key={s.title} className="card p-8">
+                <h3 className="mb-3 text-xl">{s.title}</h3>
+                <p className="mb-4 text-sm">{s.summary}</p>
+                <ul className="list-disc space-y-2 pl-5 text-sm">{s.points.map((p) => <li key={p}>{p}</li>)}</ul>
+              </article>
+            ))}
+          </div>
+          <div className="mt-10 grid grid-cols-3 gap-3 sm:grid-cols-6">
+            {NUTRITION_GARDEN_PHOTOS.map((src, i) => (
+              <div key={src} className="relative aspect-square overflow-hidden rounded-lg">
+                <Image quality={90} src={src} alt={`Agri-nutrition garden built by Tradecare, photo ${i + 1}`} fill sizes="(min-width:640px) 16vw, 33vw" className="object-cover" />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section bg-white">
+        <div className="container-site">
+          <SectionTitle eyebrow="Research and Impact Studies" title="Research portfolio" />
+          <div className="overflow-x-auto rounded-lg shadow-md">
+            <table className="w-full min-w-[640px] text-left text-sm">
+              <thead className="bg-ink-bg text-white">
+                <tr>
+                  <th scope="col" className="px-5 py-4">Period</th>
+                  <th scope="col" className="px-5 py-4">Country</th>
+                  <th scope="col" className="px-5 py-4">Summary</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-line bg-white">
+                {RESEARCH_PORTFOLIO.map((r) => (
+                  <tr key={r.summary}>
+                    <td className="px-5 py-4 align-top font-bold whitespace-nowrap text-ink">{r.period}</td>
+                    <td className="px-5 py-4 align-top">{r.country}</td>
+                    <td className="px-5 py-4">{r.summary}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <PartnersSection detailed />
+
+      {/* Investor material: out of scope for this pass, kept as-is. */}
       <section className="section bg-white">
         <div className="container-site">
           <SectionTitle eyebrow="Market Opportunity" title="Sizing the market" />
@@ -87,104 +214,6 @@ export default function AboutPage() {
                 ))}
               </tbody>
             </table>
-          </div>
-        </div>
-      </section>
-
-      <section className="section bg-white">
-        <div className="container-site grid gap-12 lg:grid-cols-2">
-          <div>
-            <span className="eyebrow">Our Mission</span>
-            <p className="border-l-4 border-primary pl-5 text-xl font-medium text-ink italic">{MISSION}</p>
-            <div className="mt-10 grid grid-cols-2 gap-6">
-              {TRACK_RECORD.map((s) => (
-                <div key={s.label} className="rounded-lg bg-cream p-6">
-                  <p className="text-4xl font-extrabold text-primary">{s.value}</p>
-                  <p className="mt-1 text-sm font-bold text-ink">{s.label}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-          <div>
-            <SectionTitle eyebrow="Why Choose Us" title="Why You Should Choose Our Services" intro={WHY_CHOOSE_US_INTRO} />
-            <ul className="space-y-6">
-              {WHY_CHOOSE_US.map((w) => (
-                <li key={w.title}>
-                  <h3 className="mb-2 text-lg">{w.title}</h3>
-                  <p className="text-sm">{w.text}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="container-site">
-          <SectionTitle eyebrow="Consulting" title="The Global Networking Expertise Provider"
-            intro="Tradecare is an agricultural consultancy that works with private sector, development actors and third sectors on projects directly intervening to improve agricultural market and food systems to policy interventions and advocacy to raise awareness and agenda setting." />
-          <div className="grid gap-8 md:grid-cols-2">
-            {CONSULTING_SERVICES.map((s) => (
-              <article key={s.title} className="card p-8">
-                <h3 className="mb-3 text-xl">{s.title}</h3>
-                <p className="mb-4 text-sm">{s.summary}</p>
-                <ul className="list-disc space-y-2 pl-5 text-sm">{s.points.map((p) => <li key={p}>{p}</li>)}</ul>
-              </article>
-            ))}
-          </div>
-          <div className="mt-10 grid grid-cols-3 gap-3 sm:grid-cols-6">
-            {NUTRITION_GARDEN_PHOTOS.map((src, i) => (
-              <div key={src} className="relative aspect-square overflow-hidden rounded-lg">
-                <Image quality={90} src={src} alt={`Agri-nutrition garden ${i + 1}`} fill sizes="(min-width:640px) 16vw, 33vw" className="object-cover" />
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section bg-white">
-        <div className="container-site">
-          <SectionTitle eyebrow="Research and Impact Studies" title="Research portfolio" />
-          <div className="overflow-x-auto rounded-lg shadow-md">
-            <table className="w-full min-w-[640px] text-left text-sm">
-              <thead className="bg-ink-bg text-white">
-                <tr>
-                  <th scope="col" className="px-5 py-4">Period</th>
-                  <th scope="col" className="px-5 py-4">Country</th>
-                  <th scope="col" className="px-5 py-4">Summary</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-line">
-                {RESEARCH_PORTFOLIO.map((r) => (
-                  <tr key={r.summary}>
-                    <td className="px-5 py-4 align-top font-bold whitespace-nowrap text-ink">{r.period}</td>
-                    <td className="px-5 py-4 align-top">{r.country}</td>
-                    <td className="px-5 py-4">{r.summary}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      <section id="partners" className="section scroll-mt-28">
-        <div className="container-site">
-          <SectionTitle eyebrow="Working together" title="Our Partners & Network" intro={PARTNER_NETWORK_INTRO} />
-          <div className={`grid gap-8 ${PARTNER_NETWORK.length > 1 ? 'md:grid-cols-2' : 'max-w-2xl'}`}>
-            {PARTNER_NETWORK.map((s) => (
-              <article key={s.name} className="card overflow-hidden">
-                <div className="relative aspect-[16/9] bg-white">
-                  <Image quality={90} src={s.image} alt={s.name} fill sizes="(min-width:768px) 50vw, 100vw" className="object-contain" />
-                </div>
-                <div className="p-5 sm:p-8">
-                  <span className="eyebrow">{s.role}</span>
-                  <h3 className="mb-4 text-xl">{s.name}</h3>
-                  <ul className="list-disc space-y-2 pl-5 text-sm">{s.points.map((p) => <li key={p}>{p}</li>)}</ul>
-                  {s.href && <a href={s.href} target="_blank" rel="noopener" className="mt-5 inline-flex min-h-11 items-center text-sm font-bold text-primary underline hover:text-primary-dark">Visit website</a>}
-                </div>
-              </article>
-            ))}
           </div>
         </div>
       </section>

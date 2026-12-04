@@ -5,7 +5,10 @@ import { WIDER_TEAM } from '@/data/companyContent';
 import { PageHeader } from '@/components/PageHeader';
 import { SectionTitle } from '@/components/SectionTitle';
 
-export const metadata: Metadata = { title: 'Team' };
+export const metadata: Metadata = {
+  title: 'Team',
+  description: 'The leadership and people behind Tradecare Africa and its five products.',
+};
 
 export default function TeamPage() {
   return (
@@ -40,7 +43,7 @@ export default function TeamPage() {
 
       <section className="section bg-white">
         <div className="container-site">
-          <SectionTitle center eyebrow="Our People" title="Our Expert Personnel to Provide Agri-Consultant Solution Services" />
+          <SectionTitle center eyebrow="Our People" title="Our people across programmes, field support and operations" />
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
             {WIDER_TEAM.map((m) => (
               <article key={m.name} className="card overflow-hidden text-center">

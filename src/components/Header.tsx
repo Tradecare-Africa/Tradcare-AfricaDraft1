@@ -7,6 +7,8 @@ import { useEffect, useState } from 'react';
 import { ChevronDown, Mail, MapPin, Menu, Phone, X } from 'lucide-react';
 import { NAV, SITE } from '@/lib/site';
 import { Socials } from './Socials';
+import { EcosystemBar } from './EcosystemBar';
+import { SearchDialog } from './SearchDialog';
 
 function isActive(pathname: string, href: string) {
   return href === '/' ? pathname === '/' : pathname.startsWith(href);
@@ -28,20 +30,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm">
-      {/* Top bar */}
-      <div className="hidden bg-ink-bg py-2.5 text-xs text-link-light lg:block">
-        <div className="container-site flex items-center justify-between">
-          <div className="flex items-center gap-6">
-            <a href={`mailto:${SITE.email}`} className="flex items-center gap-2 transition hover:text-white">
-              <Mail className="h-4 w-4 text-primary" aria-hidden="true" /> {SITE.email}
-            </a>
-            <span className="flex items-center gap-2">
-              <MapPin className="h-4 w-4 text-primary" aria-hidden="true" /> {SITE.address} · {SITE.fieldHubs.replace('Field Hubs: ', 'Hubs: ')}
-            </span>
-          </div>
-          <Socials />
-        </div>
-      </div>
+      <EcosystemBar />
 
       {/* Main nav */}
       <div className="container-site flex h-16 items-center sm:h-20 justify-between gap-6">
@@ -77,6 +66,8 @@ export function Header() {
           </ul>
         </nav>
 
+        <div className="flex items-center gap-2 sm:gap-4">
+        <SearchDialog />
         <a href={tel} className="hidden items-center gap-3 xl:flex">
           <span className="flex h-11 w-11 items-center justify-center rounded-full bg-primary text-white">
             <Phone className="h-5 w-5" aria-hidden="true" />
@@ -91,6 +82,7 @@ export function Header() {
           className="flex h-11 w-11 items-center justify-center rounded-md text-ink transition hover:text-primary lg:hidden">
           <Menu className="h-7 w-7" />
         </button>
+        </div>
       </div>
 
       {/* Mobile drawer */}
