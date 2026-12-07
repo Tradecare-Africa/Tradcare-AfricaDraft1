@@ -3,7 +3,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { Award, Check, Quote } from 'lucide-react';
 import { FOUNDER_DATA } from '@/data/tradecareData';
-import { IMG, ECOSYSTEM_PATH } from '@/lib/site';
+import { IMG, HERO_IMG, ECOSYSTEM_PATH } from '@/lib/site';
 import { PageHeader } from '@/components/PageHeader';
 import { SectionTitle } from '@/components/SectionTitle';
 
@@ -24,7 +24,7 @@ export default function FounderPage() {
   const f = FOUNDER_DATA;
   return (
     <>
-      <PageHeader title="Our Founder" imageLayout="none" />
+      <PageHeader title="Our Founder" image={HERO_IMG.founder} />
 
       <section className="section">
         <div className="container-site grid items-start gap-12 lg:grid-cols-12">
@@ -48,7 +48,7 @@ export default function FounderPage() {
             <div className="space-y-4">
               {f.biography.map((p) => <p key={p.slice(0, 32)}>{p}</p>)}
             </div>
-            <figure className="mt-8 rounded-2xl border-l-4 border-primary bg-white p-6 shadow-sm">
+            <figure className="mt-8 rounded-2xl border-l-4 border-primary bg-cream p-6">
               <Quote className="mb-3 h-6 w-6 text-primary" aria-hidden="true" />
               <blockquote className="text-lg leading-relaxed text-ink italic">“{f.quote}”</blockquote>
               <figcaption className="mt-3 text-sm font-bold text-primary">— {f.name}</figcaption>

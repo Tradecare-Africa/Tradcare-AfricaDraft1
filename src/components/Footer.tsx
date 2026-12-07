@@ -44,7 +44,7 @@ export function Footer() {
         {/* Brand, badge, newsletter */}
         <div>
           <Link href="/" aria-label={`${SITE.name} home`} className="inline-block">
-            <Image quality={90} src={SITE.logoLight} alt={SITE.name} width={640} height={254} className="mb-4 h-16 w-auto" />
+            <Image quality={90} src={SITE.logoLight} alt={SITE.name} width={1200} height={464} className="mb-4 h-16 w-auto" />
           </Link>
           <p className="mb-4 text-sm">{SITE.tagline}</p>
           <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 px-3 py-1.5 text-xs font-bold text-white">

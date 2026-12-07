@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { TEAM_MEMBERS } from '@/data/tradecareData';
 import { WIDER_TEAM } from '@/data/companyContent';
 import { PageHeader } from '@/components/PageHeader';
+import { HERO_IMG } from '@/lib/site';
 import { SectionTitle } from '@/components/SectionTitle';
 
 export const metadata: Metadata = {
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 export default function TeamPage() {
   return (
     <>
-      <PageHeader title="Leadership & Service Ecosystem Leads" image="/images/african-agriculture/nigeria-crop-inspection.jpg" />
+      <PageHeader title="Leadership & Service Ecosystem Leads" image={HERO_IMG.team} />
       <section className="section">
         <div className="container-site">
           <SectionTitle center eyebrow="Our Team" title="One accountable control tower" />

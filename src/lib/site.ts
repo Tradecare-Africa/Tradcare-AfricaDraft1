@@ -11,8 +11,8 @@ export const SITE = {
   address: 'Nairobi, Kenya',
   fieldHubs: 'Field Hubs: Kiambu (Lari / Kinale) & Embu County',
   phone: '+254 781 050 960',
-  logo: '/images/logo-dark.png',
-  logoLight: '/images/logo-light.png',
+  logo: '/images/logos/tradecare-africa.png',
+  logoLight: '/images/logos/tradecare-africa-light.png',
   // TODO: LinkedIn and X have no profile on the original site either — replace '#' with real URLs.
   socials: [
     { label: 'LinkedIn', href: '#' },
@@ -79,25 +79,44 @@ export const LOCATION = {
 export const ECOSYSTEM_PATH = '/service-ecosystem';
 
 export const IMG = {
-  hero: '/images/background/investors_background_image_description.png',
+  hero: '/images/african-agriculture/kenya-farmland-aerial.jpg',
   founder: '/images/team/1.png',
   academy: '/images/background/slider-2-1.jpg',
   zaosafi: '/images/resources/trade-care-project-4.jpg',
-  farmdatapod: '/images/background/farmer_background_image.png',
-  tcert: '/images/background/consumer_background_image.png',
+  farmdatapod: '/images/heroes/farmdatapod-farmer-tablet.jpg',
+  tcert: '/images/heroes/tcert-quality-sorting.jpg',
   market: '/images/projects/1.png',
   macadamia: '/images/projects/Untitled design/2.png',
   gardens: '/images/resources/about-four-1-11.jpg',
 } as const;
 
+/**
+ * Page-header (hero) photos for every page except the home page, each chosen to match what the page is about.
+ * Illustrative Pexels photos, saved in public/images/heroes/ (see docs/image-replacements.md).
+ */
+export const HERO_IMG = {
+  about: '/images/heroes/about-women-farmers-harvest.jpg',
+  founder: '/images/heroes/founder-woman-farmer-harvest.jpg',
+  team: '/images/heroes/team-farmers-in-field.jpg',
+  contact: '/images/heroes/contact-partnership-handshake.jpg',
+  projects: '/images/heroes/impact-coffee-harvest.jpg',
+  ecosystem: '/images/heroes/ecosystem-farm-to-market-loading.jpg',
+  legal: '/images/heroes/legal-signing-documents.jpg',
+  academy: '/images/african-agriculture/nigeria-crop-inspection.jpg',
+  zaosafi: '/images/heroes/zaosafi-avocado-harvest.jpg',
+  farmdatapod: '/images/heroes/farmdatapod-farmer-tablet.jpg',
+  tcert: '/images/heroes/tcert-quality-sorting.jpg',
+  market: '/images/heroes/market-produce-crates.jpg',
+} as const;
+
 /** Alt text for the IMG photos (checked against the images). */
 export const IMG_ALT: Record<keyof typeof IMG, string> = {
-  hero: 'Terraced highland smallholder farms in Kenya at sunrise',
+  hero: 'Aerial view of patchwork smallholder farms in Mau Narok, Kenya',
   founder: 'Joyce Wambui Gema, Founder and CEO of Tradecare Africa',
   academy: 'Raised vegetable beds in wooden crates at a farm',
   zaosafi: 'Leafy greens growing in raised sack beds',
-  farmdatapod: 'Farmer holding a phone with a QR code and fresh greens in a vegetable field',
-  tcert: 'Woman and child with a basket of vegetables carrying QR traceability labels',
+  farmdatapod: 'Farmer checking mangoes on the tree with a tablet',
+  tcert: 'Workers sorting tomatoes on a quality-control line',
   market: 'Baskets of fresh fruit and vegetables at a market stall',
   macadamia: 'Green macadamia nuts growing on a tree',
   gardens: 'Raised vegetable beds on wooden crates at a farm',
@@ -125,9 +144,9 @@ export const ecosystemList = DIVISIONS.map((d) => {
  */
 export const PROJECT_IMAGES: Record<string, { src: string; alt: string; toSupply?: boolean }> = {
   kinale: { src: '/images/african-agriculture/kenya-farmland-aerial.jpg', alt: 'Aerial view of smallholder farmland in Kenya (illustrative photo)', toSupply: true },
-  'idh-extension-pilot': { src: '/images/academy_training_field_1793344044305.jpg', alt: 'Trainer leading a field session with smallholder farmers (illustrative photo)', toSupply: true },
-  'fresh-produce-exporters-association': { src: '/images/market_export_packhouse_1793344064517.jpg', alt: 'Packed produce at a cold-chain packhouse (illustrative photo)', toSupply: true },
-  'dutch-embassy-safe-food-systems': { src: '/images/zao_safi_harvest_1793344045547.jpg', alt: 'Farmer with crates of freshly harvested produce (illustrative photo)', toSupply: true },
+  'idh-extension-pilot': { src: '/images/african-agriculture/nigeria-crop-inspection.jpg', alt: 'Farmer examining crops in the field (illustrative photo)', toSupply: true },
+  'fresh-produce-exporters-association': { src: '/images/heroes/market-produce-crates.jpg', alt: 'Crates of fresh produce ready for distribution (illustrative photo)', toSupply: true },
+  'dutch-embassy-safe-food-systems': { src: '/images/heroes/zaosafi-avocado-harvest.jpg', alt: 'Farmer with crates of freshly harvested produce (illustrative photo)', toSupply: true },
   embu: { src: IMG.macadamia, alt: IMG_ALT.macadamia },
   lari: { src: IMG.gardens, alt: IMG_ALT.gardens },
 };

@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Check, Compass, Target, X } from 'lucide-react';
 import { COMPETITOR_COMPARISON, FOUNDER_DATA, MARKET_DATA } from '@/data/tradecareData';
-import { SITE } from '@/lib/site';
+import { HERO_IMG, SITE } from '@/lib/site';
 import {
   CORE_VALUES, MISSION, NUTRITION_GARDEN_PHOTOS, PROGRAMME_EXPERIENCE, PROGRAMME_EXPERIENCE_INTRO,
   RESEARCH_PORTFOLIO, TRACK_RECORD, VISION, WHY_CHOOSE_US, WHY_CHOOSE_US_INTRO,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
-      <PageHeader title="About Tradecare Africa" image="/images/african-agriculture/african-field-worker.jpg" />
+      <PageHeader title="About Tradecare Africa" image={HERO_IMG.about} />
 
       {/* Who we are */}
       <section className="section">

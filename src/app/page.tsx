@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { ArrowRight, Check, ExternalLink, Quote, X } from 'lucide-react';
 import { IMG, PRODUCT_SITES, SITE, ecosystemList, projectList } from '@/lib/site';
 import { productTheme } from '@/lib/productColors';
-import { PRODUCT_ICONS } from '@/lib/productIcons';
+import { ProductMark } from '@/components/ProductMark';
 import { CONTROL_TOWER_COMPARISON, DATA_FLOWS, HOME_PROBLEMS, MISSION, TESTIMONIALS, VISION } from '@/data/companyContent';
 import { HeroSlider, type Slide } from '@/components/home/HeroSlider';
 import { CountUp } from '@/components/CountUp';
@@ -35,7 +35,7 @@ const slides: Slide[] = [
     cta: 'Find your solution',
     href: '#find-your-solution',
     image: IMG.hero,
-    alt: 'Lush terraced highland avocado and horticulture smallholder farms in Kenya at golden sunrise',
+    alt: 'Aerial view of patchwork smallholder farms in Mau Narok, Kenya',
   },
   ...ecosystemList.map((d) => ({
     word: d.verb,
@@ -123,13 +123,10 @@ export default function HomePage() {
           <figure>
             <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {ecosystemList.map((d) => {
-                const Icon = PRODUCT_ICONS[d.slug];
                 return (
                   <li key={d.slug} {...productTheme(d.slug)} className="relative">
                     <Link href={d.href} className="flex h-full flex-col rounded-lg border-t-4 border-product bg-cream p-5 transition hover:shadow-lg">
-                      <span className="mb-3 flex h-11 w-11 items-center justify-center rounded-lg bg-product-solid text-white">
-                        <Icon className="h-6 w-6" aria-hidden="true" />
-                      </span>
+                      <ProductMark slug={d.slug} className="mb-3 h-14 w-14" iconClassName="bg-product-solid text-white" />
                       <span className="text-xs font-bold tracking-[0.05em] text-product-ink uppercase">{d.stepNumber} · {d.verb}</span>
                       <span className="mt-1 text-lg font-extrabold text-ink">{d.name}</span>
                       <span className="mt-2 text-sm">{TOWER_LINES[d.slug]}</span>
@@ -166,14 +163,11 @@ export default function HomePage() {
           <SectionTitle eyebrow="Find your solution" title="What do you need?" />
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {PRODUCT_SITES.map((p) => {
-              const Icon = PRODUCT_ICONS[p.slug];
               return (
                 <li key={p.slug} {...productTheme(p.slug)}>
                   <a href={p.url} target="_blank" rel="noopener"
                     className="group flex h-full items-center gap-4 rounded-lg bg-white p-5 shadow-md transition hover:shadow-xl">
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-product-tint text-product-ink">
-                      <Icon className="h-6 w-6" aria-hidden="true" />
-                    </span>
+                    <ProductMark slug={p.slug} className="h-14 w-14" />
                     <span className="min-w-0 flex-1">
                       <span className="block text-lg font-extrabold text-ink">{p.oneLiner}</span>
                       <span className="flex items-center gap-1 text-sm font-bold text-product-ink">

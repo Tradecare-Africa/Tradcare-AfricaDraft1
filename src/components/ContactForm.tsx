@@ -7,7 +7,7 @@ import { ecosystemList } from '@/lib/site';
 import { postForm } from '@/lib/postForm';
 
 const TOPICS = [...ecosystemList.map((d) => d.detail.uniqueCta.formCategory), 'Partnership or programme', 'General inquiry'];
-const field = 'w-full rounded-md border border-body-light bg-white min-h-11 px-4 py-3 text-base text-ink sm:text-sm transition focus:border-primary aria-[invalid=true]:border-[#b42318]';
+const field = 'w-full rounded-md border border-line bg-cream min-h-11 px-4 py-3 text-base text-ink sm:text-sm transition focus:border-primary aria-[invalid=true]:border-[#b42318]';
 
 type Status = { state: 'idle' | 'loading' | 'success' } | { state: 'error'; message: string; fields?: Record<string, string> };
 

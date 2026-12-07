@@ -150,7 +150,7 @@ export const PARTNER_NETWORK_INTRO =
 
 /** Partner tiles for Home and About. `logo` only where a file exists in public/images; others render as text tiles. */
 export const PARTNERS: { name: string; role: string; logo?: string; href?: string }[] = [
-  { name: 'React Cert Africa', role: 'Certification body that uses T-Cert', logo: '/images/blog/react cert logo.png', href: 'https://www.reactcertafrica.com' },
+  { name: 'React Cert Africa', role: 'Certification body that uses T-Cert', logo: '/images/logos/react-cert-africa.png', href: 'https://www.reactcertafrica.com' },
   { name: 'IDH', role: 'Programme partner' },
   { name: 'Embassy of the Netherlands', role: 'Programme partner' },
   { name: 'Fresh Produce Exporters Association', role: 'Industry partner' },
@@ -165,7 +165,7 @@ export const PARTNER_NETWORK = [
   {
     name: 'React Cert Africa',
     role: 'Certification body that uses T-Cert',
-    image: '/images/blog/react cert logo.png',
+    image: '/images/logos/react-cert-africa.png',
     href: 'https://www.reactcertafrica.com',
     points: [
       'Independent product and management system certification body, operating since 2017 (React Cert Africa’s own history).',

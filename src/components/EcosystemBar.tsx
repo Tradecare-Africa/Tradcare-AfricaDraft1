@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { ChevronDown, ExternalLink } from 'lucide-react';
 import { PRODUCT_SITES } from '@/lib/site';
-import { PRODUCT_ICONS } from '@/lib/productIcons';
+import { ProductMark } from './ProductMark';
 import { productTheme } from '@/lib/productColors';
 
 type Lang = 'en' | 'sw';
@@ -61,14 +61,11 @@ export function EcosystemBar() {
               <p className="px-3 pt-2 pb-1 text-[0.6875rem] font-bold tracking-[0.05em] text-body-light uppercase">Our ecosystem</p>
               <ul>
                 {PRODUCT_SITES.map((p) => {
-                  const Icon = PRODUCT_ICONS[p.slug];
                   return (
                     <li key={p.slug} {...productTheme(p.slug)}>
                       <a href={p.url} target="_blank" rel="noopener" onClick={() => setOpen(false)}
                         className="flex min-h-11 items-center gap-3 rounded-md px-3 py-2.5 transition hover:bg-product-tint">
-                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-product-tint text-product-ink">
-                          <Icon className="h-5 w-5" aria-hidden="true" />
-                        </span>
+                        <ProductMark slug={p.slug} className="h-10 w-10" iconSize="h-5 w-5" />
                         <span className="min-w-0 flex-1">
                           <span className="block text-sm font-bold text-ink">{p.name}</span>
                           <span className="block text-xs text-body-light">{p.oneLiner}</span>

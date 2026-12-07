@@ -1,11 +1,11 @@
 import { PageHeader } from './PageHeader';
-import { SITE } from '@/lib/site';
+import { HERO_IMG, SITE } from '@/lib/site';
 
 /** Placeholder legal page. The final text is still to be supplied by the company. */
 export function LegalPlaceholder({ title, sections }: { title: string; sections: string[] }) {
   return (
     <>
-      <PageHeader title={title} />
+      <PageHeader title={title} image={HERO_IMG.legal} />
       <section className="section">
         <div className="container-site max-w-3xl">
           <p className="mb-8 rounded-lg border border-wheat bg-white p-5 text-sm text-ink">
