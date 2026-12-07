@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { ecosystemList, IMG } from '@/lib/site';
+import { ecosystemList, HERO_IMG, IMG } from '@/lib/site';
 import { PageHeader } from '@/components/PageHeader';
 import { ImageCard } from '@/components/ImageCard';
 import { SectionTitle } from '@/components/SectionTitle';
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function ServiceEcosystemPage() {
   return (
     <>
-      <PageHeader title="Our Service Ecosystem" image={IMG.zaosafi} />
+      <PageHeader title="Our Service Ecosystem" image={HERO_IMG.ecosystem} />
       <section className="section">
         <div className="container-site">
           <SectionTitle eyebrow="Service Ecosystem · Five Integrated Pillars" title="Train · Produce · Digitise · Assure · Connect"

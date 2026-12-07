@@ -11,12 +11,12 @@
   --color-secondary: #327039;      /* Forest Fern */
   --color-wheat: #f0be49;          /* Wheat Field Sunrise */
   --color-ink: #133020;            /* Tilled Earth */
-  --color-ink-bg: #133020;         /* Tilled Earth */
+  --color-ink-bg: #1a4530;         /* Tilled Earth, lightened for dark-section backgrounds */
   --color-body: #3a4f41;
-  --color-body-light: #5a6d61;     /* darkened from #6a7e72: 4.8:1 on Alabaster Hay, 5.5:1 on white */
+  --color-body-light: #6a7e72;
   --color-link-light: #f8edd9;     /* Alabaster Hay */
-  --color-cream: #f8edd9;          /* Alabaster Hay: page background (was #faf7f2) */
-  --color-line: #e2d5bd;           /* slightly deeper so dividers still show on Alabaster Hay */
+  --color-cream: #faf7f2;
+  --color-line: #e5dfd3;
   --color-focus: #dd5c36;
 
   --radius-md: 0.5rem;
@@ -112,8 +112,7 @@
     @apply inline-flex items-center justify-center rounded-lg bg-primary px-7 py-3.5 text-sm font-bold tracking-wide text-white uppercase transition hover:bg-primary-hover;
   }
   .eyebrow {
-    /* primary-dark: Cherry Grove itself is only 3.2:1 on Alabaster Hay */
-    @apply mb-3 block text-xs font-bold tracking-[0.05em] text-primary-dark uppercase;
+    @apply mb-3 block text-xs font-bold tracking-[0.05em] text-primary uppercase;
   }
   .prose-site p {
     @apply mb-5 leading-relaxed;

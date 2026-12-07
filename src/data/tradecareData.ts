@@ -1371,8 +1371,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       value: '12,000+',
       label: 'Farmers and extension cadres trained to date'
     },
-    image: '/images/academy_training_field_1793344044305.jpg',
-    imageAlt: 'Tradecare Academy field agronomy training with smallholder farmers'
+    image: '/images/african-agriculture/nigeria-crop-inspection.jpg',
+    imageAlt: 'Farmer examining crops in the field during practical agronomy learning'
   },
   {
     id: 'grace-kinyua',
@@ -1400,8 +1400,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       value: '3.15×',
       label: 'Poverty line multiple achieved for cluster producers'
     },
-    image: '/images/zao_safi_harvest_1793344045547.jpg',
-    imageAlt: 'Fresh export Hass avocados and vegetables managed by Zao Safi Extension'
+    image: '/images/heroes/zaosafi-avocado-harvest.jpg',
+    imageAlt: 'Crate of freshly harvested avocados'
   },
   {
     id: 'kelvin-ochieng',
@@ -1429,8 +1429,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       value: '100%',
       label: 'Smallholder verifiable consent and GPS traceability'
     },
-    image: '/images/farm_data_pod_digital_1793344046730.jpg',
-    imageAlt: 'Agronomist recording GPS compliance records on Farm Data Pod'
+    image: '/images/heroes/farmdatapod-farmer-tablet.jpg',
+    imageAlt: 'Farmer checking mangoes on the tree with a tablet'
   },
   {
     id: 'faith-karanja',
@@ -1458,8 +1458,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       value: 'SaaS',
       label: 'Certification management software for certification bodies'
     },
-    image: '/images/tcert_inspection_audit_1793344046749.jpg',
-    imageAlt: 'Quality inspector checking produce on a packhouse line during an audit'
+    image: '/images/heroes/tcert-quality-sorting.jpg',
+    imageAlt: 'Workers sorting tomatoes on a quality-control line'
   },
   {
     id: 'samuel-kiprono',
@@ -1487,8 +1487,8 @@ export const TEAM_MEMBERS: TeamMember[] = [
       value: '+10–20%',
       label: 'Average price premium delivered to hub producers over farm-gate brokers'
     },
-    image: '/images/market_export_packhouse_1793344064517.jpg',
-    imageAlt: 'Tradecare Market cold-chain export packhouse and logistics facility'
+    image: '/images/heroes/market-produce-crates.jpg',
+    imageAlt: 'Stacked crates of fresh oranges ready for distribution'
   }
 ];
 

@@ -6,7 +6,8 @@
     "dev": "next dev -p 3000",
     "build": "next build",
     "start": "next start",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "images:heroes": "node scripts/fetch-hero-images.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.72.0",

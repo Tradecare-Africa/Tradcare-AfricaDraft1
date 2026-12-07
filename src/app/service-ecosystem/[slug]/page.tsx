@@ -1,8 +1,10 @@
 import Link from 'next/link';
+import Image from 'next/image';
+import { PRODUCT_LOGOS } from '@/lib/productIcons';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { ArrowLeftRight, CheckCircle2 } from 'lucide-react';
-import { ECOSYSTEM_PATH, ecosystemList } from '@/lib/site';
+import { ECOSYSTEM_PATH, HERO_IMG, ecosystemList } from '@/lib/site';
 import { productTheme } from '@/lib/productColors';
 import { PageHeader } from '@/components/PageHeader';
 import { ServicesSidebar } from '@/components/ServicesSidebar';
@@ -33,14 +35,19 @@ export default async function ServiceEcosystemProductPage({ params }: Props) {
   const d = ecosystemList.find((x) => x.slug === slug);
   if (!d) notFound();
   const det = d.detail;
+  const logo = PRODUCT_LOGOS[d.slug];
 
   return (
     <div {...productTheme(d.slug)}>
-      <PageHeader title={det.name} image={d.image} crumbs={[{ label: 'Service Ecosystem', href: ECOSYSTEM_PATH }]} />
+      <PageHeader title={det.name} image={HERO_IMG[d.slug]} crumbs={[{ label: 'Service Ecosystem', href: ECOSYSTEM_PATH }]} />
 
       <section className="section">
         <div className="container-site grid gap-12 lg:grid-cols-[minmax(0,1fr)_340px]">
           <div>
+            {logo && (
+              <Image src={logo.src} alt={`${det.name} logo`} width={logo.width} height={logo.height}
+                className={`mb-6 w-auto ${logo.width / logo.height > 2 ? 'h-14 sm:h-16' : 'h-24 sm:h-28'}`} />
+            )}
             <span className="mb-3 inline-block rounded-full bg-product-tint px-3 py-1 text-xs font-bold tracking-[0.05em] text-product-ink uppercase">{det.badgeText}</span>
             <h2 className="mb-6">{det.heroHeadline}</h2>
             <div className="prose-site">
@@ -62,6 +69,14 @@ export default async function ServiceEcosystemProductPage({ params }: Props) {
                 </div>
               ))}
             </div>
+
+            {d.slug === 'academy' && (
+              <figure className="mb-12">
+                <Image src="/images/logos/tradecare-academy-sample-certificate.jpg" alt="Sample Tradecare Academy certificate of completion for an Integrated Pest Management course"
+                  width={1400} height={990} sizes="(min-width:1024px) 700px, 100vw" className="w-full rounded-lg border border-line shadow-md" />
+                <figcaption className="mt-3 text-sm text-body-light">Sample Tradecare Academy certificate of completion.</figcaption>
+              </figure>
+            )}
 
             <h3 className="mb-5 text-2xl">Services</h3>
             <Accordion

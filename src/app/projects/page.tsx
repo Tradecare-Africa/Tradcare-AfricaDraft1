@@ -3,7 +3,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { ArrowRight } from 'lucide-react';
 import { PAST_PARTNERS, PAST_PROJECTS } from '@/data/companyContent';
-import { IMG, projectList } from '@/lib/site';
+import { HERO_IMG, IMG, projectList } from '@/lib/site';
 import { PageHeader } from '@/components/PageHeader';
 import { ImageCard } from '@/components/ImageCard';
 import { SectionTitle } from '@/components/SectionTitle';
@@ -19,7 +19,7 @@ export default function ProjectsPage() {
   const rest = projectList.filter((p) => p !== featured);
   return (
     <>
-      <PageHeader title="Proven Impact" image={IMG.market} />
+      <PageHeader title="Proven Impact" image={HERO_IMG.projects} />
       <section className="section">
         <div className="container-site">
           <SectionTitle eyebrow="Programmes & Case Studies" title="Results in the field"
