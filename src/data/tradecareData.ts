@@ -1095,8 +1095,6 @@ export interface CaseStudy {
   buyers?: string[];
 }
 
-const TO_SUPPLY = '[to supply]';
-
 export const CASE_STUDIES: CaseStudy[] = [
   {
     id: 'kinale',
@@ -1113,7 +1111,11 @@ export const CASE_STUDIES: CaseStudy[] = [
       { value: '85%', label: 'Certification pass rate' },
       { value: 'Significant', label: 'Input cost reduction [figure to supply]' },
     ],
-    story: { challenge: TO_SUPPLY, whatWeDid: TO_SUPPLY, results: TO_SUPPLY },
+    story: {
+      challenge: "Members of the Kinale Farmers Association dealt with separate trainers, input suppliers, auditors and buyers, and none of them shared information. Most farm records were kept on paper or not at all, so certification audits were hard to pass and much of the produce went to informal markets at low prices.",
+      whatWeDid: "We brought four Tradecare products together under one Control Tower. Zao Safi agronomists gave members regular field support using the RASTA method and supplied LEIT inputs to bring costs down. Farm Data Pod captured each farm's records, activities and inputs at source, so audit documents were ready before the auditor arrived. Certification preparation ran alongside the field work, and Tradecare Market connected certified members to buyers.",
+      results: "85% of members passed certification, against an industry baseline of about 40%. Members cut their input costs significantly, and their produce now reaches buyers with records that trace it back to the farm. Kinale is our reference case for what happens when the products are used together rather than one at a time.",
+    },
   },
   {
     id: 'idh-extension-pilot',
@@ -1130,7 +1132,11 @@ export const CASE_STUDIES: CaseStudy[] = [
       { value: '85%', label: 'Farmer retention' },
       { value: 'Significant', label: 'Yield improvement [figure to supply]' },
     ],
-    story: { challenge: TO_SUPPLY, whatWeDid: TO_SUPPLY, results: TO_SUPPLY },
+    story: {
+      challenge: "Coffee farmers in Embu County had little access to extension. Public extension officers are few and visit rarely, so advice given once seldom turned into lasting change on the farm, and yields stayed low.",
+      whatWeDid: "With IDH, we ran a three-year pilot from 2020 to 2023 to test the RASTA method at scale. Extension agents worked with 3,000 coffee farmers organised in clusters. They registered each farm, analysed its practices against targets, shared the gaps with the farmer, and coached them to close those gaps season after season.",
+      results: "85% of farmers stayed in the programme across the three years, and participating farmers saw significant yield improvement. The pilot validated RASTA as the field method that Zao Safi uses today.",
+    },
   },
   {
     id: 'fresh-produce-exporters-association',
@@ -1145,7 +1151,11 @@ export const CASE_STUDIES: CaseStudy[] = [
       { value: '15', label: 'Member companies, all certified' },
       { value: '1', label: 'Industry-wide training curriculum developed' },
     ],
-    story: { challenge: TO_SUPPLY, whatWeDid: TO_SUPPLY, results: TO_SUPPLY },
+    story: {
+      challenge: "Member companies of the Fresh Produce Exporters Association needed GLOBALG.A.P. and food safety management system (FSMS) certification to keep selling to export markets. Each company was preparing on its own, with uneven skills and documentation.",
+      whatWeDid: "From 2021 to 2022 we designed a certification programme for 15 member companies. We assessed each company's gaps, trained their staff on GLOBALG.A.P. and FSMS requirements, and helped them put the documents and practices in place before their audits. We turned the training material into a curriculum the whole industry could use.",
+      results: "All 15 companies achieved certification. The industry-wide training curriculum carries on in the certification preparation training offered through Tradecare Academy.",
+    },
   },
   {
     id: 'dutch-embassy-safe-food-systems',
@@ -1160,7 +1170,11 @@ export const CASE_STUDIES: CaseStudy[] = [
     metrics: [
       { value: '70%', label: 'Farmer–buyer repeat transaction rate' },
     ],
-    story: { challenge: TO_SUPPLY, whatWeDid: TO_SUPPLY, results: TO_SUPPLY },
+    story: {
+      challenge: "Smallholder farmers around Nairobi grew food close to a large urban market but sold mostly through informal channels, with no steady buyers and little proof that their produce was safe. Urban buyers wanted safe, reliable supply but had no easy way to find it.",
+      whatWeDid: "Under the Embassy of the Netherlands' Safe Food Systems programme, from 2021 to 2023, we linked smallholders in Nairobi's peri-urban areas directly with urban buyers. We supported farmers on food safety practices and helped farmers and buyers agree on volumes, quality and regular deliveries.",
+      results: "70% of farmer–buyer relationships led to repeat transactions, so the linkages lasted well beyond a first sale. The programme shaped how Tradecare Market connects farmers with buyers today.",
+    },
   },
   {
     id: 'embu',
@@ -1176,6 +1190,11 @@ export const CASE_STUDIES: CaseStudy[] = [
       { value: '3.15×', label: 'Above poverty line (up from 0.85×)' },
       { value: 'US$11.74', label: 'Farm-level value per $1 invested' },
     ],
+    story: {
+      challenge: "Organic macadamia farmers in Embu sold small, uneven volumes and harvested about 20 kg of nuts per tree. Household income sat below the poverty line (0.85× the line), and buyers had no reliable way to check quality or organic practice.",
+      whatWeDid: "With Jungle Nuts Kenya, we built a complete service delivery model for 1,800 organic macadamia farmers organised in 14 village clusters. Each cluster received field training and coaching, farm records were kept to support organic certification, and the clusters aggregated and sold their nuts together. IDH and NewForesight assessed the model in a public case report in 2019.",
+      results: "The assessment modelled yields tripling to 60+ kg per tree and net smallholder income rising 245% by year 10, taking households to 3.15× the poverty line. Every US$1 invested generated US$11.74 of value at farm level.",
+    },
     lessonsLearned: [
       'The cluster is the functional unit: Aggregation works best at 30–170 farmers. Today’s Zao Safi hubs are its successors.',
       'Digital transparency builds trust: Reliable records are now carried by Farm Data Pod.',
@@ -1196,6 +1215,11 @@ export const CASE_STUDIES: CaseStudy[] = [
       { value: '100%', label: 'Farmer data consent captured' },
       { value: 'Oct 2026', label: 'All producers into full CONNECT offtake' },
     ],
+    story: {
+      challenge: "Members of the Lari Horticulture Cooperative grow snow peas, brassicas and other cool-climate vegetables that supermarkets want. Supermarket supply demands consistent quality, low pesticide residues and records that most smallholders did not keep.",
+      whatWeDid: "We are deploying the full Tradecare suite with the cooperative. All 275 producers are registered on Farm Data Pod, with their consent and GPS-mapped plots. Resident agronomists coach farmers at a 1:50 ratio using the RASTA method, and Tradecare Market links the cooperative to Carrefour Kenya, QuickMart and premium wholesalers, with cold-chain haulage to Nairobi.",
+      results: "Every producer in the cooperative is registered and 144 farmers are actively running RASTA. Members keep full ownership of their crop, and all producers were set to move into full offtake through Tradecare Market from October 2026.",
+    },
     buyers: ['Carrefour Kenya', 'QuickMart Supermarkets', 'Local Premium Wholesalers'],
     lessonsLearned: [
       'Resident agronomists coaching 1:50 ensure 0% pesticide residue rejection on supermarket shelves.',
