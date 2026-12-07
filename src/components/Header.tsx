@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { ChevronDown, Mail, MapPin, Menu, Phone, X } from 'lucide-react';
 import { NAV, SITE } from '@/lib/site';
+import { chromeLabel, UI_STRINGS, useLanguage } from '@/lib/i18n';
 import { Socials } from './Socials';
 import { EcosystemBar } from './EcosystemBar';
 import { SearchDialog } from './SearchDialog';
@@ -16,6 +17,8 @@ function isActive(pathname: string, href: string) {
 
 export function Header() {
   const pathname = usePathname();
+  const { lang } = useLanguage();
+  const t = UI_STRINGS[lang];
   const [open, setOpen] = useState(false);
 
   useEffect(() => setOpen(false), [pathname]);
@@ -46,7 +49,7 @@ export function Header() {
               return (
                 <li key={item.href} className="group relative flex h-full items-center">
                   <Link href={item.href} className={linkCls} aria-current={active ? 'page' : undefined}>
-                    {item.label}
+                    {chromeLabel(item.href, item.label, lang)}
                     {item.children && <ChevronDown className="h-4 w-4 transition group-hover:rotate-180" aria-hidden="true" />}
                   </Link>
                   {item.children && (
@@ -54,7 +57,7 @@ export function Header() {
                       {item.children.map((c) => (
                         <li key={c.href}>
                           <Link href={c.href} className={`block px-5 py-2.5 text-sm font-semibold transition hover:bg-cream hover:text-primary ${pathname === c.href ? 'text-primary' : 'text-ink'}`}>
-                            {c.label}
+                            {chromeLabel(c.href, c.label, lang)}
                           </Link>
                         </li>
                       ))}
@@ -73,12 +76,12 @@ export function Header() {
             <Phone className="h-5 w-5" aria-hidden="true" />
           </span>
           <span className="leading-tight">
-            <span className="block text-xs text-body-light">Call Us</span>
+            <span className="block text-xs text-body-light">{t.callUs}</span>
             <span className="font-bold text-ink">{SITE.phone}</span>
           </span>
         </a>
 
-        <button type="button" onClick={() => setOpen(true)} aria-label="Open menu" aria-expanded={open}
+        <button type="button" onClick={() => setOpen(true)} aria-label={t.openMenu} aria-expanded={open}
           className="flex h-11 w-11 items-center justify-center rounded-md text-ink transition hover:text-primary lg:hidden">
           <Menu className="h-7 w-7" />
         </button>
@@ -92,7 +95,7 @@ export function Header() {
           className={`absolute inset-y-0 left-0 flex w-80 max-w-[85vw] flex-col overflow-y-auto bg-ink-bg text-link-light transition-transform duration-300 ${open ? 'translate-x-0' : '-translate-x-full'}`}>
           <div className="flex items-center justify-between border-b border-white/10 p-5">
             <Image quality={90} src={SITE.logoLight} alt={SITE.name} width={1200} height={464} className="h-10 w-auto" />
-            <button type="button" onClick={() => setOpen(false)} aria-label="Close menu" tabIndex={open ? 0 : -1}
+            <button type="button" onClick={() => setOpen(false)} aria-label={t.closeMenu} tabIndex={open ? 0 : -1}
               className="flex h-11 w-11 items-center justify-center rounded-md transition hover:text-white">
               <X className="h-6 w-6" />
             </button>
@@ -103,14 +106,14 @@ export function Header() {
                 {item.children ? (
                   <details className="group">
                     <summary tabIndex={open ? 0 : -1} className="flex min-h-11 cursor-pointer list-none items-center justify-between py-4 font-bold text-white [&::-webkit-details-marker]:hidden">
-                      {item.label}
+                      {chromeLabel(item.href, item.label, lang)}
                       <ChevronDown className="h-4 w-4 text-primary transition group-open:rotate-180" aria-hidden="true" />
                     </summary>
                     <ul className="space-y-1 pb-4 pl-3">
-                      <li><Link href={item.href} tabIndex={open ? 0 : -1} className="flex min-h-11 items-center py-2 text-sm transition hover:text-white">All {item.label}</Link></li>
+                      <li><Link href={item.href} tabIndex={open ? 0 : -1} className="flex min-h-11 items-center py-2 text-sm transition hover:text-white">All {chromeLabel(item.href, item.label, lang)}</Link></li>
                       {item.children.map((c) => (
                         <li key={c.href}>
-                          <Link href={c.href} tabIndex={open ? 0 : -1} className="flex min-h-11 items-center py-2 text-sm transition hover:text-white">{c.label}</Link>
+                          <Link href={c.href} tabIndex={open ? 0 : -1} className="flex min-h-11 items-center py-2 text-sm transition hover:text-white">{chromeLabel(c.href, c.label, lang)}</Link>
                         </li>
                       ))}
                     </ul>
@@ -118,7 +121,7 @@ export function Header() {
                 ) : (
                   <Link href={item.href} tabIndex={open ? 0 : -1}
                     className={`block py-4 font-bold transition hover:text-primary ${isActive(pathname, item.href) ? 'text-primary' : 'text-white'}`}>
-                    {item.label}
+                    {chromeLabel(item.href, item.label, lang)}
                   </Link>
                 )}
               </li>

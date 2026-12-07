@@ -11,7 +11,7 @@
   --color-secondary: #327039;      /* Forest Fern */
   --color-wheat: #f0be49;          /* Wheat Field Sunrise */
   --color-ink: #133020;            /* Tilled Earth */
-  --color-ink-bg: #133020;         /* Tilled Earth */
+  --color-ink-bg: #1a4530;         /* Tilled Earth, lightened for dark-section backgrounds */
   --color-body: #3a4f41;
   --color-body-light: #6a7e72;
   --color-link-light: #f8edd9;     /* Alabaster Hay */

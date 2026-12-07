@@ -5,9 +5,7 @@ import { ChevronDown, ExternalLink } from 'lucide-react';
 import { PRODUCT_SITES } from '@/lib/site';
 import { ProductMark } from './ProductMark';
 import { productTheme } from '@/lib/productColors';
-
-type Lang = 'en' | 'sw';
-const LANG_KEY = 'tc-lang';
+import { UI_STRINGS, useLanguage, type Lang } from '@/lib/i18n';
 
 /**
  * Thin bar above the header: "A Tradecare Africa company · Our ecosystem ▾ · EN / SW".
@@ -15,23 +13,11 @@ const LANG_KEY = 'tc-lang';
  */
 export function EcosystemBar() {
   const [open, setOpen] = useState(false);
-  const [lang, setLang] = useState<Lang>('en');
+  const { lang, setLang: chooseLang } = useLanguage();
+  const t = UI_STRINGS[lang];
   const menuId = useId();
   const wrapRef = useRef<HTMLDivElement>(null);
   const btnRef = useRef<HTMLButtonElement>(null);
-
-  // TODO(i18n): EN/SW is UI-only for now. The choice is stored, but no Swahili content exists yet.
-  useEffect(() => {
-    try {
-      const saved = window.localStorage.getItem(LANG_KEY);
-      if (saved === 'en' || saved === 'sw') setLang(saved);
-    } catch { /* storage unavailable */ }
-  }, []);
-
-  const chooseLang = (l: Lang) => {
-    setLang(l);
-    try { window.localStorage.setItem(LANG_KEY, l); } catch { /* storage unavailable */ }
-  };
 
   useEffect(() => {
     if (!open) return;
@@ -46,19 +32,19 @@ export function EcosystemBar() {
     <div className="bg-ink-bg text-xs text-link-light">
       <div className="container-site flex min-h-10 items-center justify-between gap-3">
         <p className="truncate">
-          <span className="hidden sm:inline">A Tradecare Africa company</span>
-          <span className="sm:hidden">Tradecare Africa</span>
+          <span className="hidden sm:inline">{t.company}</span>
+          <span className="sm:hidden">{t.companyShort}</span>
         </p>
         <div className="flex items-center gap-1 sm:gap-4">
           <div ref={wrapRef} className="sm:relative">
             <button ref={btnRef} type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls={menuId}
               className="flex min-h-10 items-center gap-1 px-2 font-bold text-white transition hover:text-link-light">
-              Our ecosystem
+              {t.ourEcosystem}
               <ChevronDown className={`h-3.5 w-3.5 transition ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
             </button>
             <div id={menuId} hidden={!open}
               className="absolute inset-x-0 top-full z-[60] mt-px bg-white p-2 text-body shadow-xl sm:inset-x-auto sm:right-0 sm:w-80 sm:rounded-b-lg">
-              <p className="px-3 pt-2 pb-1 text-[0.6875rem] font-bold tracking-[0.05em] text-body-light uppercase">Our ecosystem</p>
+              <p className="px-3 pt-2 pb-1 text-[0.6875rem] font-bold tracking-[0.05em] text-body-light uppercase">{t.ourEcosystem}</p>
               <ul>
                 {PRODUCT_SITES.map((p) => {
                   return (

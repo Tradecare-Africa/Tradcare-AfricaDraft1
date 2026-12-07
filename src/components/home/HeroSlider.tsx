@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
-export type Slide = { word: string; title: string; text: string; cta: string; href: string; image: string; alt: string };
+export type Slide = { id: string; word: string; title: React.ReactNode; text: React.ReactNode; cta: React.ReactNode; href: string; image: string; alt: string };
 
 /**
  * Auto-advancing crossfade hero.
@@ -63,7 +63,7 @@ export function HeroSlider({ slides, interval = 5000 }: { slides: Slide[]; inter
       {slides.map((s, i) => {
         const active = i === index;
         return (
-          <div key={s.title} role="group" aria-roledescription="slide" aria-label={`${i + 1} of ${slides.length}`}
+          <div key={s.id} role="group" aria-roledescription="slide" aria-label={`${i + 1} of ${slides.length}`}
             aria-hidden={!active} inert={!active}
             className={`absolute inset-0 transition-opacity duration-1000 ease-in-out motion-reduce:transition-none ${active ? 'z-10 opacity-100' : 'z-0 opacity-0'}`}>
             {/* Hero images load eagerly; only the first is high priority (LCP). */}
@@ -102,7 +102,7 @@ export function HeroSlider({ slides, interval = 5000 }: { slides: Slide[]; inter
           </div>
           <div className="flex items-center">
             {slides.map((s, i) => (
-              <button key={s.title} type="button" onClick={() => go(i)} aria-label={`Go to slide ${i + 1}`}
+              <button key={s.id} type="button" onClick={() => go(i)} aria-label={`Go to slide ${i + 1}`}
                 aria-current={i === index} className="group flex h-11 w-7 items-center justify-center">
                 <span className={`block h-2.5 rounded-full transition-all ${i === index ? 'w-6 bg-primary' : 'w-2.5 bg-white/60 group-hover:bg-white'}`} />
               </button>

@@ -28,6 +28,14 @@ export const MISSION =
 export const VISION =
   'An African agricultural sector where smallholder farmers, cooperatives and exporters have seamless access to certification, knowledge, data, technical support and market connections through integrated digital platforms.';
 
+/** Swahili translation of MISSION, used on the home page (src/app/page.tsx). */
+export const MISSION_SW =
+  'Kubadilisha minyororo ya thamani ya kilimo barani Afrika kwa kutoa suluhisho jumuishi za kidijitali zinazowezesha wakulima, wasindikaji na wasafirishaji kufikia masoko ya hali ya juu, kutumia mbinu endelevu za uzalishaji, na kujenga biashara imara na zenye faida.';
+
+/** Swahili translation of VISION, used on the home page (src/app/page.tsx). */
+export const VISION_SW =
+  'Sekta ya kilimo barani Afrika ambapo wakulima wadogo, vyama vya ushirika na wasafirishaji wanapata kwa urahisi uthibitisho, maarifa, data, msaada wa kiufundi na miunganisho ya soko kupitia mifumo jumuishi ya kidijitali.';
+
 /**
  * Strategic Website Guide v1.1, section 3.3.
  * Value 1 is reworded: the guide calls Tradecare an accredited certification body, which conflicts
@@ -227,6 +235,13 @@ export const HOME_PROBLEMS = [
   { title: 'Value is lost.', text: 'Without data or certification, good produce sells below its worth.' },
 ];
 
+/** Swahili translation of HOME_PROBLEMS, same order. */
+export const HOME_PROBLEMS_SW = [
+  { title: 'Watoa huduma wengi mno.', text: 'Wakulima hushughulika na wakufunzi, wanunuzi, wakaguzi na programu zisizowasiliana.' },
+  { title: 'Uthibitisho ni mgumu.', text: 'Wanunuzi na sheria za Umoja wa Ulaya hudai rekodi ambazo mashamba mengi hayana.' },
+  { title: 'Thamani hupotea.', text: 'Bila data au uthibitisho, mazao bora huuzwa chini ya thamani yake halisi.' },
+];
+
 /** Guide 8.4 Data Flow Architecture. */
 export const DATA_FLOWS = [
   { from: 'T-Cert', to: 'Farm Data Pod', what: 'Certification status, audit findings, compliance requirements' },
@@ -237,6 +252,16 @@ export const DATA_FLOWS = [
   { from: 'All products', to: 'Tradecare dashboard', what: 'Aggregated statistics and impact metrics' },
 ];
 
+/** Swahili translation of DATA_FLOWS' `what` field, same order ('from'/'to' are product names and stay as-is). */
+export const DATA_FLOWS_WHAT_SW = [
+  'Hali ya uthibitisho, matokeo ya ukaguzi, mahitaji ya uzingatiaji',
+  'Rekodi za shamba, kumbukumbu za shughuli, nyaraka za kabla ya ukaguzi',
+  'Data ya ufuatiliaji, rekodi za ubora, vyanzo vilivyothibitishwa',
+  'Hali ya kukamilisha mafunzo, uthibitisho wa vyeti',
+  'Rekodi za ziara za ugani, mapendekezo, vipimo vya udongo',
+  'Takwimu za jumla na vipimo vya matokeo',
+];
+
 /** Guide 4.4 Traditional vs. Control Tower Approach. */
 export const CONTROL_TOWER_COMPARISON = [
   { traditional: 'Multiple service providers with no coordination', tower: 'Single integrated platform with unified governance' },
@@ -244,6 +269,15 @@ export const CONTROL_TOWER_COMPARISON = [
   { traditional: 'Farmer manages multiple relationships', tower: 'Single relationship with comprehensive support' },
   { traditional: 'Inconsistent service quality', tower: 'Standardised excellence across all touchpoints' },
   { traditional: 'Limited visibility into operations', tower: 'End-to-end transparency and traceability' },
+];
+
+/** Swahili translation of CONTROL_TOWER_COMPARISON, same order. */
+export const CONTROL_TOWER_COMPARISON_SW = [
+  { traditional: 'Watoa huduma wengi wasioratibiana', tower: 'Jukwaa moja jumuishi lenye uongozi mmoja' },
+  { traditional: 'Data iliyogawanyika kwenye mifumo isiyounganika', tower: 'Muundo wa data unaoshirikiwa unaowezesha uelewa kati ya huduma' },
+  { traditional: 'Mkulima husimamia uhusiano mbalimbali', tower: 'Uhusiano mmoja wenye msaada kamili' },
+  { traditional: 'Ubora wa huduma usio sawa', tower: 'Ubora ulioratibiwa katika kila hatua' },
+  { traditional: 'Uwazi mdogo kuhusu shughuli', tower: 'Uwazi na ufuatiliaji wa mwanzo hadi mwisho' },
 ];
 
 /** Placeholders from the design. Replace with real, approved quotes. */
