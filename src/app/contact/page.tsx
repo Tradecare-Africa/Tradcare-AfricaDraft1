@@ -6,14 +6,17 @@ import { PageHeader } from '@/components/PageHeader';
 import { ContactForm } from '@/components/ContactForm';
 import { CONTACT_EXTRA } from '@/data/companyContent';
 
-export const metadata: Metadata = { title: 'Contact' };
+export const metadata: Metadata = {
+  title: 'Contact',
+  description: 'Contact Tradecare Africa in Nairobi: email, phone, office location and an inquiry form for our products and programmes.',
+};
 
 export default function ContactPage() {
   const items = [
     { Icon: MapPin, title: 'Central Operations', lines: [SITE.address, CONTACT_EXTRA.streetAddress, SITE.fieldHubs] },
     { Icon: Mail, title: 'Direct Email Inquiries', lines: [SITE.email, 'Response time within 24 hours'], href: `mailto:${SITE.email}` },
     { Icon: Phone, title: 'Phone', lines: [SITE.phone, `Mobile: ${CONTACT_EXTRA.phoneMobile}`], href: `tel:${SITE.phone.replace(/\s/g, '')}` },
-    { Icon: ShieldCheck, title: 'TCert Assurance', lines: ['Operating independently since 2017', 'FLOCERT Structural Governance Separation Model'] },
+    { Icon: ShieldCheck, title: 'T-Cert Software', lines: ['Certification management software for certification bodies', 'For a demo, choose "T-Cert Software" in the form'] },
   ];
   return (
     <>
@@ -21,7 +24,7 @@ export default function ContactPage() {
       <section className="section">
         <div className="container-site grid items-start gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
-            <span className="eyebrow">Partner With TradeCare</span>
+            <span className="eyebrow">Partner With Tradecare</span>
             <h2 className="mb-6">{SITE.legalName}</h2>
             <p className="mb-10">{SITE.description}</p>
             <ul className="space-y-6">
@@ -49,7 +52,7 @@ export default function ContactPage() {
       <section className="bg-white">
         <iframe
           src={LOCATION.embedUrl}
-          title="Map: TradeCare Africa office, Nairobi"
+          title="Map: Tradecare Africa office, Nairobi"
           className="block h-[320px] w-full border-0 sm:h-[420px]"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"

@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? {
         title: `${d.detail.name} · Service Ecosystem`,
         description: d.detail.heroSubheadline,
-        openGraph: { title: `${d.detail.name} · TradeCare Africa Service Ecosystem`, description: d.detail.heroSubheadline },
+        openGraph: { title: `${d.detail.name} · Tradecare Africa Service Ecosystem`, description: d.detail.heroSubheadline },
       }
     : {};
 }
@@ -155,7 +155,7 @@ export default async function ServiceEcosystemProductPage({ params }: Props) {
           <SectionTitle eyebrow="Service Ecosystem" title="Other Service Ecosystem products" />
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {ecosystemList.filter((x) => x.slug !== d.slug).map((x) => (
-              <ImageCard key={x.slug} product={x.slug} href={x.href} image={x.image} kicker={`0${x.stepNumber} · ${x.verb}`} title={x.name} text={x.tagline} cta="Explore" />
+              <ImageCard key={x.slug} product={x.slug} href={x.href} image={x.image} imageAlt={x.imageAlt} kicker={`0${x.stepNumber} · ${x.verb}`} title={x.name} text={x.tagline} cta="Explore" />
             ))}
           </div>
         </div>

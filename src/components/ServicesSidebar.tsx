@@ -29,7 +29,7 @@ export function ServicesSidebar({ active }: { active?: string }) {
         </ul>
       </div>
       <div className="rounded-lg bg-ink-bg p-6 text-link-light shadow-md">
-        <h3 className="mb-2 text-lg text-white">Partner With TradeCare</h3>
+        <h3 className="mb-2 text-lg text-white">Partner With Tradecare</h3>
         <p className="mb-5 text-sm">Response time within 24 hours.</p>
         <p className="mb-2 flex items-center gap-2 text-sm">
           <Mail className="h-4 w-4 text-primary" aria-hidden="true" />
