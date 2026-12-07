@@ -159,14 +159,14 @@ export const PARTNER_NETWORK_INTRO =
 /** Partner tiles for Home and About. `logo` only where a file exists in public/images; others render as text tiles. */
 export const PARTNERS: { name: string; role: string; logo?: string; href?: string }[] = [
   { name: 'React Cert Africa', role: 'Certification body that uses T-Cert', logo: '/images/logos/react-cert-africa.png', href: 'https://www.reactcertafrica.com' },
-  { name: 'IDH', role: 'Programme partner' },
-  { name: 'Embassy of the Netherlands', role: 'Programme partner' },
-  { name: 'Fresh Produce Exporters Association', role: 'Industry partner' },
-  { name: 'Jungle Nuts', role: 'Value chain partner' },
-  { name: 'Wageningen University', role: 'Research and education partner' },
-  { name: 'Meru University', role: 'Research and education partner' },
-  { name: 'Carrefour Kenya', role: 'Retail buyer' },
-  { name: 'QuickMart', role: 'Retail buyer' },
+  { name: 'IDH', role: 'Programme partner', logo: '/images/logos/partners/idh.svg', href: 'https://www.idhsustainabletrade.com' },
+  { name: 'Embassy of the Netherlands', role: 'Programme partner', logo: '/images/logos/partners/nl-embassy.svg', href: 'https://www.netherlandsandyou.nl/web/kenya' },
+  { name: 'Fresh Produce Exporters Association', role: 'Industry partner', logo: '/images/logos/partners/fpeak.png', href: 'https://fpeak.org' },
+  { name: 'Jungle Nuts', role: 'Value chain partner', logo: '/images/logos/partners/jungle-nuts.png' },
+  { name: 'Wageningen University', role: 'Research and education partner', logo: '/images/logos/partners/wageningen.svg', href: 'https://www.wur.nl/en' },
+  { name: 'Meru University', role: 'Research and education partner', logo: '/images/logos/partners/meru-university.png', href: 'https://www.must.ac.ke' },
+  { name: 'Carrefour Kenya', role: 'Retail buyer', logo: '/images/logos/partners/carrefour.svg', href: 'https://www.carrefour.ke' },
+  { name: 'QuickMart', role: 'Retail buyer', logo: '/images/logos/partners/quickmart.png', href: 'https://www.quickmart.co.ke' },
 ];
 
 export const PARTNER_NETWORK = [
