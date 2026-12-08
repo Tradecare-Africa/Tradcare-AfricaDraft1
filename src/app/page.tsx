@@ -149,7 +149,7 @@ export default function HomePage() {
                 return (
                   <li key={d.slug} {...productTheme(d.slug)} className="relative">
                     <Link href={d.href} className="flex h-full flex-col rounded-lg border-t-4 border-product bg-cream p-5 transition hover:shadow-lg">
-                      <ProductMark slug={d.slug} className="mb-3 h-14 w-14" iconClassName="bg-product-solid text-white" />
+                      <ProductMark plain slug={d.slug} className="mb-3 h-14 w-14" iconClassName="bg-product-solid text-white" />
                       <span className="text-xs font-bold tracking-[0.05em] text-product-ink uppercase">{d.stepNumber} · {d.verb}</span>
                       <span className="mt-1 text-lg font-extrabold text-ink">{d.name}</span>
                       <span className="mt-2 text-sm"><Localized en={TOWER_LINES[d.slug]} sw={TOWER_LINES_SW[d.slug]} /></span>
@@ -194,7 +194,7 @@ export default function HomePage() {
                 <li key={p.slug} {...productTheme(p.slug)}>
                   <a href={p.url} target="_blank" rel="noopener"
                     className="group flex h-full items-center gap-4 rounded-lg bg-white p-5 shadow-md transition hover:shadow-xl">
-                    <ProductMark slug={p.slug} className="h-14 w-14" />
+                    <ProductMark plain slug={p.slug} className="h-14 w-14" />
                     <span className="min-w-0 flex-1">
                       <span className="block text-lg font-extrabold text-ink">{p.oneLiner}</span>
                       <span className="flex items-center gap-1 text-sm font-bold text-product-ink">

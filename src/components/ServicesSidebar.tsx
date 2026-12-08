@@ -5,7 +5,7 @@ import { productTheme } from '@/lib/productColors';
 
 export function ServicesSidebar({ active }: { active?: string }) {
   return (
-    <aside className="space-y-8">
+    <aside className="space-y-8 lg:sticky lg:top-36 lg:self-start">
       <div className="rounded-lg bg-white p-6 shadow-md">
         <h3 className="mb-4 text-lg"><Link href={ECOSYSTEM_PATH} className="transition hover:text-primary">Service Ecosystem</Link></h3>
         <ul className="space-y-2">
